@@ -5,8 +5,6 @@ Before receiving any sensor data, the gyroscope must be initialized.
 * On the **BeginPlay** event, call the **EnableGyroscopeValues** node from your `SonyGamepadSensorsProxy`.
 * Set the target `ControllerId` (default is 0) and ensure `bEnableGyroscope` is set to `true`.
 
-<img width="900" alt="Gyro_Aim_Tutorial_On" src="https://github.com/user-attachments/assets/431250f6-b892-4219-b79e-d47cc33dbeae" />
-
 ## 🔄 2. Gyro Reset and Recalibration
 It is standard practice to allow the player to reset the camera and pause the gyro input to reposition their hands physically.
 * Create an input action for resetting (e.g., `IA_Gyro_Reset`).
@@ -20,14 +18,11 @@ Use the continuous vector data from the gyroscope to drive the camera.
 * **Pitch (Up/Down):** Extract the **Y-axis** from the gyro vector, negate the float (using **NegateFloat**), and connect it to the **AddControllerPitchInput** node.
 * **Yaw (Left/Right):** Extract the **Z-axis** from the gyro vector and connect it directly to the **AddControllerYawInput** node.
 
-<img width="1080" alt="Gyro_Aim_Tutorial_Actions" src="https://github.com/user-attachments/assets/21f93608-e846-4a4b-a216-f3cd0b9b5fa7" />
 
 ## 📊 4. Additional Sensors (Optional)
 If your project requires raw physical data, whether for UI debug information or procedural animations:
 * Map `IA_Accel` to capture and store the accelerometer vector.
 * Map `IA_Inclination` to capture and store the device's tilt/inclination vector.
-
-<img width="1080" alt="image" src="https://github.com/user-attachments/assets/21502788-b326-4c76-a35c-eb884be66d64" />
 
 ---
 
