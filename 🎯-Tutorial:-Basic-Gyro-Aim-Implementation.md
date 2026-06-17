@@ -50,5 +50,5 @@ Requires Blender version 4.0.2 or higher, can be downloaded here
 ---
 
 <p align="center">
-  <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/Wiki"><strong> Beack to the home </strong></a>
+  <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/Wiki"><strong> Back to the home </strong></a>
 </p>
