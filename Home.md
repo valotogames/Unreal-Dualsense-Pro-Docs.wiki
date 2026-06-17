@@ -17,14 +17,6 @@
 
 Go to the official page on the Unreal Engine Marketplace (FAB): **[Middleware Gold Edition - FAB](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)**
 
-### Manual Installation
-
-Please run the following commands in your terminal (Git Bash, PowerShell, or CMD):
-```bash
-# Clone the repository at version (tag)
-git clone -b [tag] --single-branch https://github.com/rafaelvaloto/Unreal-Dualsense-Pro.git
-```
-
 ## 🛠️ Workflow: Live Haptic Prototyping (Console to Blueprint)
 This complete workflow is detailed in the following guides:
 
