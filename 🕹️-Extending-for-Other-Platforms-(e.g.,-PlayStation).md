@@ -77,5 +77,5 @@ public class NewDeveloper : ModuleRules
 
 ***
 <p align="center">
-  <a href="https://github.com/rafaelvaloto/Unreal-Dualsense-Pro-Docs/wiki">Back to the home</a>
+  <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki">Back to the home</a>
 </p>
