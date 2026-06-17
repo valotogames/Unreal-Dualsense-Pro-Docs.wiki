@@ -26,15 +26,7 @@ First, we need to create a Structure that will define what each row in our Data 
 
 Now we'll create the Data Table or Struct that uses this structure to store our effects.
 
-1.  In the Content Browser, right-click and go to **Miscellaneous > Data Table**.
-2.  A "Pick Row Structure" window will pop up. Find and select the `S_Trigger_Raw` (or whatever you named it) structure you just created.
-3.  Click **OK** and name your new Data Table something like `DT_TriggerEffects`.
-4.  Open the Data Table. You can now add rows. Each **Row Name** is the unique ID you'll use to call the effect.
-5.  For each row, expand the `Raw_Trigger` array and add **10 elements** (one for each byte).
-6.  Fill in the string values for each byte based on the effects you found using the console.
-
-Here is an example of a Data Table with two effects, `Feedback_Trigger_L` and `Bow_Trigger_R`.
-
+For each row, expand the `Raw_Trigger` array and add **10 elements** (one for each byte).
 
 **Example (Automatic Gun):**
 * **Raw_Trigger:**
