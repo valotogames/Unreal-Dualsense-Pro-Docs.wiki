@@ -193,7 +193,7 @@ ds.SetTrigR 1 27 10 01 28 0f 0d
 
 * **[[💥 Managing Custom Triggers with Data Tables]]** Learn to store and use your effects in Blueprints.
 
----
+***
 <p align="center">
-  <a href="https://github.com/rafaelvaloto/Unreal-Dualsense-Pro-Docs/wiki">Back to the home</a>
+  <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki">Back to the home</a>
 </p>
