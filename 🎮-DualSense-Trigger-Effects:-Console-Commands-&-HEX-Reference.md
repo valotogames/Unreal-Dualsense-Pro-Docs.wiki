@@ -10,18 +10,14 @@ Using the console commands or Data Tables requires you to provide values in **he
 
 Hexadecimal uses 16 "digits" instead of 10.
 
-| Decimal | Hexadecimal |
-| :--- | :--- |
-| 0-9 | `0-9` |
-| **10** | **`A`** |
-| **11** | **`B`** |
-| **12** | **`C`** |
-| **13** | **`D`** |
-| **14** | **`E`** |
-| **15** | **`F`** |
+| 0-9 | Hex. | 10-15 | Hex. | ...255 | Hex. |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **0** | **`0x0`** | **10** | **`0x0A`** | **16** | **`0x10`** |
+| **1** | **`0x1`** | **11** | **`0x0B`** | **64** | **`0x40`** |
+| **9** | **`0x9`** | **15** | **`0x0F`** | **255** | **`0xFF`** |
 
-Need to convert a specific number not on the list?
-**[➡️ Use this simple Decimal-to-Hex Converter](https://www.rapidtables.com/convert/number/decimal-to-hex.html)**
+<a target="new" href="https://www.rapidtables.com/convert/number/decimal-to-hex.html?x=">Open this link in a new tab to convert decimals from 0 to 255 to hexadecimal.</a>
+
 
 ## 2. Console Commands
 
