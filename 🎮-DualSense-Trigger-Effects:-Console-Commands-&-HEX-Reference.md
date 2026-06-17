@@ -16,7 +16,7 @@ Hexadecimal uses 16 "digits" instead of 10.
 | **1** | **`0x1`** | **11** | **`0x0B`** | **64** | **`0x40`** |
 | **9** | **`0x9`** | **15** | **`0x0F`** | **255** | **`0xFF`** |
 
-<a target="new" href="https://www.rapidtables.com/convert/number/decimal-to-hex.html?x=">Open this link in a new tab to convert decimals from 0 to 255 to hexadecimal.</a>
+<a target="_blank" href="https://www.rapidtables.com/convert/number/decimal-to-hex.html?x=">Open this link in a new tab to convert decimals from 0 to 255 to hexadecimal.</a>
 
 
 ## 2. Console Commands
