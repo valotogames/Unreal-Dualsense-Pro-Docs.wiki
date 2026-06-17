@@ -48,6 +48,7 @@ The DualSense controller accepts a 10-byte array to configure each trigger. The 
 * **Console Example:**
 (Starts resistance at ~75% with max force)
 ```cpp
+ds.SetTrigR <DeviceId> <hex bytes...>
 ds.SetTrigR 1 01 4f cf
 ds.SetTrigR 1 01 8c ff
 ds.SetTrigR 1 01 a5 ff
@@ -62,6 +63,7 @@ ds.SetTrigR 1 01 1a ff
 * **Console Examples (from Log):**
 
 ```cpp
+ds.SetTrigR <DeviceId> <hex bytes...>
 ds.SetTrigR 1 02 80 a0 ff
 ds.SetTrigL 1 02 80 a0 ff
 ```
@@ -71,6 +73,7 @@ ds.SetTrigL 1 02 80 a0 ff
 * **Console Examples (from Log):**
 
 ```cpp
+ds.SetTrigR <DeviceId> <hex bytes...>
 ds.SetTrigR 1 21 fe 03 f8 ff ff 3f
 ds.SetTrigL 1 21 c0 03 00 00 fc 3f
 ds.SetTrigR 1 21 c7 00 ff 01 fc 00
@@ -106,6 +109,7 @@ Result: Strong, clickless bow from position 2 to 8.
 * **Console Examples (from Log):**
 
 ```cpp
+ds.SetTrigR <DeviceId> <hex bytes...>
 ds.SetTrigR 1 22 02 01 0f
 ds.SetTrigR 1 22 82 02 3f
 ds.SetTrigR 1 22 02 01 3b
@@ -123,6 +127,7 @@ ds.SetTrigR 1 22 02 01 3f
 * **Console Examples (from Log):**
 
 ```cpp
+ds.SetTrigR <DeviceId> <hex bytes...>
 ds.SetTrigR 1 23 02 02 1e 04
 ds.SetTrigR 1 23 04 01 0f 04
 ds.SetTrigR 1 23 20 02 0f 02
@@ -136,6 +141,7 @@ ds.SetTrigR 1 23 20 02 0f 02
 * **Structure:** `[25] [StartPos_Bitmask_LSB] [StartPos_Bitmask_MSB] [Force 0-255] ...`
 * **Console Examples (from Log):**
 ```cpp
+ds.SetTrigR <DeviceId> <hex bytes...>
 ds.SetTrigR 1 25 20 01 07
 ds.SetTrigR 1 25 c0 00 02
 ds.SetTrigR 1 25 40 01 07
@@ -152,6 +158,7 @@ ds.SetTrigR 1 25 20 01 00
 * **Console Examples (from Log):**
 
 ```cpp
+ds.SetTrigR <DeviceId> <hex bytes...>
 ds.SetTrigR 1 26 f8 3 00 00 8f 3f 0 0 9
 ds.SetTrigR 1 26 fc 3 80 24 49 12 0 0 9
 ds.SetTrigR 1 26 f0 3 00 40 92 24 0 0 9
@@ -179,6 +186,7 @@ ds.SetTrigR 1 26 00 3 00 00 00 1b 0 0 0c
 
 **Console Examples (from Log):**
 ```cpp
+ds.SetTrigR <DeviceId> <hex bytes...>
 ds.SetTrigR 1 27 02 02 3a 0a 05
 ds.SetTrigR 1 27 02 02 3a 0a 05
 ds.SetTrigR 1 27 40 01 3a 0a 05
