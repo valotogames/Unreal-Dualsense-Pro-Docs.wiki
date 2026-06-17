@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/228bfd85-ba4f-4eed-aab4-1dd50467cd76" alt="Unreal-Dualsense Documentation" style="display: block; margin: 0 auto; max-width: 100%;">
-</p>
+
 
 <h1 align="center">Middleware Unreal-Dualsense-Pro Documentation</h1>
 <p align="center">
