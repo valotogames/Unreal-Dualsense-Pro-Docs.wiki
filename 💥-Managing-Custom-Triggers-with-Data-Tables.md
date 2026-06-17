@@ -5,20 +5,7 @@ This tutorial shows you how to store all your custom HEX trigger effects in a ce
 
 ## Step 1: Create the Data Structure (Struct)
 
-First, we need to create a Structure that will define what each row in our Data Table looks like.
-
 1.  In the Content Browser, right-click and go to **Blueprints > Structure**.
-2.  Name it something like `S_Trigger_Raw`.
-3.  Open the new Structure.
-4.  Add one variable:
-    * **Variable Name:** `Raw_Trigger`
-    * **Variable Type:** `String`
-    * **Container:** Change from "Single" to **"Array"**.
-5.  Save and close the Structure.
-
-
-> **Why an Array of Strings?**
-> The `Custom Trigger` node in Blueprints requires an **Array of Strings** for its `Hex Bytes` input. Each string in the array represents one byte (e.g., "0x22").
 
 <img width="637" height="266" alt="S_Structure_Triggers" src="https://github.com/user-attachments/assets/0ea26ce2-469f-457c-992c-cd0fef8cfc3b" />
 
