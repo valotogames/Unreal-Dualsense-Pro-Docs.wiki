@@ -35,7 +35,7 @@ If your project requires raw physical data, whether for UI debug information or 
 
 To speed up your implementation, you can review the functional setup by downloading the demo project.
 
-* [📥 **Download Example Project - Gyro Aim (.zip)**](https://drive.google.com/file/d/1n6x9lGsKJEP5pZaZ4rTnqeE6Q4O0vdmt/view?usp=drive_link) *(Insert download link here)*
+* [📥 **Download Example Project - Gyro Aim (.zip)**](https://drive.google.com/file/d/1n6x9lGsKJEP5pZaZ4rTnqeE6Q4O0vdmt/view?usp=drive_link) 
 
 ### 📂 File and Folder Structure
 When downloading the project, you will find the assets following this exact directory structure:
@@ -55,5 +55,5 @@ Requires Blender version 4.0.2 or higher, can be downloaded here
 ---
 
 <p align="center">
-  <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/Wiki"><strong>🔙 Back to the home</strong></a>
+  <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/Wiki"><strong> Beack to the home </strong></a>
 </p>
