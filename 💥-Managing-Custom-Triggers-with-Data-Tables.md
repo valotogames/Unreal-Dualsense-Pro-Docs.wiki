@@ -20,12 +20,11 @@ First, we need to create a Structure that will define what each row in our Data 
 > **Why an Array of Strings?**
 > The `Custom Trigger` node in Blueprints requires an **Array of Strings** for its `Hex Bytes` input. Each string in the array represents one byte (e.g., "0x22").
 
-<img width="620" height="266" alt="S_Trigger" src="https://github.com/user-attachments/assets/c3b77894-27e2-4687-99e9-728d4fb8db1f" />
+<img width="637" height="266" alt="S_Structure_Triggers" src="https://github.com/user-attachments/assets/0ea26ce2-469f-457c-992c-cd0fef8cfc3b" />
 
+## Step 2: Create the Data Table or Struct
 
-## Step 2: Create the Data Table
-
-Now we'll create the Data Table that uses this structure to store our effects.
+Now we'll create the Data Table or Struct that uses this structure to store our effects.
 
 1.  In the Content Browser, right-click and go to **Miscellaneous > Data Table**.
 2.  A "Pick Row Structure" window will pop up. Find and select the `S_Trigger_Raw` (or whatever you named it) structure you just created.
@@ -37,38 +36,20 @@ Now we'll create the Data Table that uses this structure to store our effects.
 Here is an example of a Data Table with two effects, `Feedback_Trigger_L` and `Bow_Trigger_R`.
 
 
-**Example Row (Bow Effect):**
-* **Row Name:** `Bow_Effect_R`
+**Example (Automatic Gun):**
 * **Raw_Trigger:**
-    * `[0]` "0x22"
-    * `[1]` "0xFE"
+    * `[0]` "0x26"
+    * `[1]` "0xf8"
     * `[2]` "0x03"
-    * `[3]` "0xF8"
-    * `[4]` "0x00"
-    * `[5]` "0xF5"
-    * `[6]` "0x2A"
-    * `[7]` "0x00"
-    * `[8]` "0x00"
-    * `[9]` "0x08"
+    * `[3]` "0x0"
+    * `[4]` "0x0"
+    * `[5]` "0x0"
+    * `[6]` "0xf3"
+    * `[7]` "0x0"
+    * `[8]` "0x0"
+    * `[9]` "0x09"
 
-<img width="644" height="351" alt="DS_BaseTable" src="https://github.com/user-attachments/assets/ac1f9311-62b4-409a-ac76-098b618fde34" />
-
-
-## Step 3: Call the Effect in Blueprint
-
-This is the easy part. Now, anywhere in your game (like your Player Controller or Character Blueprint), you can call these effects by their Row Name.
-
-1.  Get a reference to your Data Table (you can make this a variable).
-2.  Use the **Get Data Table Row** node.
-3.  Use the **Break S_Trigger_Raw** node on the `Out Row` pin.
-4.  Call the **Custom Trigger** node.
-5.  Connect the `Raw Trigger` (String Array) pin to the `Hex Bytes` pin.
-
-Here is the complete Blueprint logic:
-<img width="818" height="308" alt="DataTableRef" src="https://github.com/user-attachments/assets/4e28be62-9177-4c42-9e86-6fd579d5c65e" />
-
-
-That's it! Now to add a new effect or change an old one, you only have to edit the `DT_TriggerEffects` Data Table, and every Blueprint that references it will be updated automatically.
+<img width="900" alt="S_Triggers" src="https://github.com/user-attachments/assets/4ebab078-514a-4a66-868e-c090543d0325" />
 
 ***
 <p align="center">
