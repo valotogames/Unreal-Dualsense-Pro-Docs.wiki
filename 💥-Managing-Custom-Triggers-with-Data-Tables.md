@@ -70,7 +70,7 @@ Here is the complete Blueprint logic:
 
 That's it! Now to add a new effect or change an old one, you only have to edit the `DT_TriggerEffects` Data Table, and every Blueprint that references it will be updated automatically.
 
----
+***
 <p align="center">
-  <a href="https://github.com/rafaelvaloto/Unreal-Dualsense-Pro-Docs/wiki">Back to the home</a>
+  <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki">Back to the home</a>
 </p>
