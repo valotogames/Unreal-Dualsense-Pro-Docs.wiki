@@ -1,5 +1,6 @@
 <div align="center">
-<img  width="500px" src="https://assetsio.reedpopcdn.com/db815754_1edf_4e94_bf92_ee811a6bdef6.jpeg?width=1200&fit=bounds&quality=80&format=jpg&auto=webp" /></di>
+<img width="500"  alt="DualSense Controller" src="https://github.com/user-attachments/assets/658838d2-b19f-477e-a57c-ce038557f449" />
+</di>
 
 <h1 align="center">Middleware Unreal-Dualsense-Pro Documentation</h1>
 <p align="center">
