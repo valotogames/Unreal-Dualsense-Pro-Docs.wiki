@@ -19,7 +19,7 @@ Go to the official page on the Unreal Engine Marketplace (FAB): **[Middleware Go
 
 ## 🎓 Tutorials
 
-* 🎯 [Tutorial: Basic Gyro Aim Implementation](#-Basic-Gyro-Aim-Implementation): Learn how to translate raw gyroscope sensor data into high-precision camera controls.
+* [[🎯 Tutorial: Basic Gyro Aim Implementation]]: Learn how to translate raw gyroscope sensor data into high-precision camera controls.
 
 ## 🛠️ Workflow: Live Haptic Prototyping (Console to Blueprint)
 This complete workflow is detailed in the following guides:
