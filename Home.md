@@ -17,6 +17,10 @@
 
 Go to the official page on the Unreal Engine Marketplace (FAB): **[Middleware Gold Edition - FAB](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)**
 
+## 🎓 Tutorials
+
+* 🎯 [Tutorial: Basic Gyro Aim Implementation](#-Basic-Gyro-Aim-Implementation): Learn how to translate raw gyroscope sensor data into high-precision camera controls.
+
 ## 🛠️ Workflow: Live Haptic Prototyping (Console to Blueprint)
 This complete workflow is detailed in the following guides:
 
