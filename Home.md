@@ -20,6 +20,7 @@ Go to the official page on the Unreal Engine Marketplace (FAB): **[Middleware Go
 ## 🎓 Tutorials
 
 * [[🎯 Tutorial: Basic Gyro Aim Implementation]]: Learn how to translate raw gyroscope sensor data into high-precision camera controls.
+* [[💣 Prototyping and implementation of adaptive triggers in practice]]: Integrating Adaptive Triggers for Weapons.
 
 ## 🛠️ Workflow: Live Haptic Prototyping (Console to Blueprint)
 This complete workflow is detailed in the following guides:
