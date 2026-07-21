@@ -57,7 +57,7 @@ In your `Fire` action logic, configure a deadzone of `0.85`. This ensures that t
 ## ⭐ Credits
 
 * **A.D | Fab**
-    * (A.D | Fab)[https://www.fab.com/sellers/A.D]
+    * [AD Fab](https://www.fab.com/sellers/A.D)
 * **3D Models:**
     * ["AK-47(Disassembly of weapons)"](https://skfb.ly/6rzPT) by skartemka (Licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/)).
     * "H&K MP5" by wisdom3D (Licensed under Creative Commons Attribution-NonCommercial).
