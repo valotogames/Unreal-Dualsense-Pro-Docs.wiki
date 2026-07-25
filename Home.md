@@ -20,8 +20,10 @@ Go to the official page on the Unreal Engine Marketplace (FAB): **[Middleware Go
 Access is not automated by FAB. You must fill out our [Access Form](https://forms.gle/vvCwZrnkHgMpshc48) with your GitHub username and the Order ID from your FAB purchase receipt. Once verified, you will receive an invitation to the private repository **Unreal-Dualsense-Pro**.
 
 ## 🎓 Tutorials
+* [[⌨️🎮 Unreal Engine 5: Common UI & Enhanced Input Setup Guide]]: This guide explains how to configure Unreal Engine 5's Common UI alongside the Enhanced Input system to achieve real-time controller hot-swapping and dynamic input icon updates.
 
 * [[🎯 Tutorial: Basic Gyro Aim Implementation]]: Learn how to translate raw gyroscope sensor data into high-precision camera controls.
+
 * [[💣 Prototyping and implementation of adaptive triggers in practice]]: Integrating Adaptive Triggers for Weapons.
 
 ## 🛠️ Workflow: Live Haptic Prototyping (Console to Blueprint)
