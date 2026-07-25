@@ -1,7 +1,7 @@
 **Exclusive example project for the Middleware Unreal Dualsense Pro - Gold Edition.**
 [Controller Support - Gold Edition | Fab](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)
 
-[Exclusive Access Request: CommonInput UI UE 5.8](https://forms.gle/aL6y8wthYEZAnuv57)
+[Exclusive Access Request: CommonInput UI Project Sample in UE 5.8](https://forms.gle/aL6y8wthYEZAnuv57)
 
 This guide explains how to configure Unreal Engine 5's Common UI alongside the Enhanced Input system to achieve real-time controller hot-swapping and dynamic input icon updates.
 
