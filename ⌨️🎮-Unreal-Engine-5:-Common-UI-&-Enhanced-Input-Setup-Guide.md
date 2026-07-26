@@ -65,7 +65,6 @@ The Action Data Table acts as the bridge between your logical actions and the Co
 2. Add a new row for each UI action (e.g., `MoveBackward`).
 3. Link the row to your corresponding **Enhanced Input Action** (`UInputAction`). *Note: Leave Default Keys empty, as Enhanced Input will handle the bindings.*
 
-<img width="464" alt="Create_DataTableActions" src="https://github.com/user-attachments/assets/61086958-b8d0-4b0e-a967-915e7cd4e01f" />
 <img width="323" alt="Create_DTCommon" src="https://github.com/user-attachments/assets/8120157d-fb90-411d-9ded-a6ce15b22eee" />
 
 ---
