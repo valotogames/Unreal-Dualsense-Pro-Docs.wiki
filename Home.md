@@ -9,8 +9,10 @@ Your complete guide to integrating DualSense™ and DualShock®4 immersive featu
  A detailed document with real-world application projects will be available soon.
 </p>
 
-
 ## 🚀 Getting Started
+
+> [!IMPORTANT]
+> [[⚠ Breaking Changes: Core Module Rename (v3.1.0 & v2.7.0)]]
 
 ### Quick Installation
 
