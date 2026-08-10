@@ -4,10 +4,9 @@
 
 <h1 align="center">Middleware Unreal-Dualsense-Pro Documentation</h1>
 <p align="center">
-  Your complete guide to integrating all the immersive features of the DualSense™ controller into your Unreal Engine projects.
-</p>
+Your complete guide to integrating DualSense™ and DualShock®4 immersive features into your Unreal Engine projects.</p>
 <p align="center">
-  A detailed document with organized and commented real-world application projects will be available soon.
+ A detailed document with real-world application projects will be available soon.
 </p>
 
 
