@@ -16,7 +16,7 @@ Your complete guide to integrating DualSense™ and DualShock®4 immersive featu
 
 ### Quick Installation
 
-Go to the official page on the Unreal Engine Marketplace (FAB): **[Middleware V3.1 - FAB](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)**
+Go to the official page on the Unreal Engine Marketplace (FAB): **[Middleware v3.1.0 - FAB](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)**
 
 Access is not automated by FAB. You must fill out our [Access Form](https://forms.gle/vvCwZrnkHgMpshc48) with your GitHub username and the Order ID from your FAB purchase receipt. Once verified, you will receive an invitation to the private repository **Unreal-Dualsense-Pro**.
 
