@@ -65,7 +65,7 @@ public class NewDeveloper : ModuleRules
 
         PublicDependencyModuleNames.AddRange(new string[] { 
             ...
-            "WindowsDualsense_ds5w" 
+            "GamepadMiddleware"
         });
 
         // Add your custom SDK libraries here
