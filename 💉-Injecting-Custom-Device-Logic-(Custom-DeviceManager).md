@@ -21,12 +21,21 @@ If you want your custom manager to support native Unreal features, ensure it imp
 
 ### Custom implementation example:
 
+```
+"Plugins": [
+   {
+      "Name": "GamepadMiddleware",
+      "Enabled": true
+   }
+]
+```
+
 1. Create your custom class inheriting from `DeviceManager`:
 
 ```cpp
 #include "DeviceManager.h"
 #include "Modules/ModuleManager.h"
-#include "WindowsDualsense_ds5w.h"
+#include "GamepadMiddleware.h"
 
 using namespace GCDevice;
 class FMyCustomDeviceManager : public DeviceManager
@@ -89,7 +98,7 @@ public:
     virtual bool IsGameModule() const override { return true; }
 
     virtual void StartupModule() override {
-        FWindowsDualsense_ds5wModule::SetCustomInputDeviceFactory([](const TSharedRef<FGenericApplicationMessageHandler>& InHandler)
+        FGamepadMiddlewareModule::SetCustomInputDeviceFactory([](const TSharedRef<FGenericApplicationMessageHandler>& InHandler)
         {
             UE_LOG(LogTemp, Log, TEXT("MyProject Game Module: Init FMyCustomDeviceManager."));
             return MakeShared<FMyCustomDeviceManager>(InHandler);
@@ -113,9 +122,9 @@ public class NewDeveloper : ModuleRules
         // Required for Concepts and Policy-Based architecture
         CppStandard = CppStandardVersion.Cpp20;
 
-        PublicDependencyModuleNames.AddRange(new string[] { 
+        PublicDependencyModuleNames.AddRange(new string[] {
             ...
-            "WindowsDualsense_ds5w" 
+            "GamepadMiddleware"
         });
     }
 }
