@@ -21,5 +21,6 @@
 ### ⚠ Breaking Changes
 * [[⚠ Breaking Changes (v1, v2, v3)|⚠ Breaking Changes: Core Module Rename (v3.1.0 & v2.7.0)]]
 ---
-
 <p align="center"><a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs">⬅️ Back to Main Repository</a></p>
+
+---
