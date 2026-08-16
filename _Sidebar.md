@@ -1,8 +1,7 @@
-## Unreal-Dualsense-Pro
+## Middleware Unreal-Dualsense pro
 
 ### 🚀 Getting Started
 * [[Home|Home]]
-* [[⚠ Breaking Changes|⚠ Breaking Changes: Core Module Rename (v3.1.0 & v2.7.0)]]
 * [Download on FAB](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)
 * [Get access to a private repository](https://forms.gle/vvCwZrnkHgMpshc48)
 
@@ -19,5 +18,7 @@
 * [[Custom Device Logic|💉 Injecting Custom Device Logic (Custom DeviceManager)]]
 * [[Extending for Other Platforms|🕹️ Extending for Other Platforms (e.g., PlayStation)]]
 
+### ⚠ Breaking Changes
+* [[⚠ Breaking Changes (v1, v2, v3)|⚠ Breaking Changes: Core Module Rename (v3.1.0 & v2.7.0)]]
 ---
 **[⬅️ Back to Main Repository](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs)**
