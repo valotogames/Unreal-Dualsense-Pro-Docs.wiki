@@ -4,7 +4,7 @@
 * [[Home|Home]]
 * [[⚠ Breaking Changes|⚠ Breaking Changes: Core Module Rename (v3.1.0 & v2.7.0)]]
 * [Download on FAB](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)
-* [Repository Access Form](https://forms.gle/vvCwZrnkHgMpshc48)
+* [Get access to a private repository](https://forms.gle/vvCwZrnkHgMpshc48)
 
 ### 🎓 Tutorials
 * [[Common UI & Enhanced Input|⌨️🎮 Unreal Engine 5: Common UI & Enhanced Input Setup Guide]]
