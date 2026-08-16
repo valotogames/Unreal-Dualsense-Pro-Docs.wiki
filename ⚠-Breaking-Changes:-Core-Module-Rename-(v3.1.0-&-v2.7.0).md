@@ -1,3 +1,4 @@
+### ⚠ Breaking Changes: Core Module Rename (v3.1.0, v2.7.0, v1.10.1)
 
 Due to a structural rename of the core plugin module in these updates, existing API function nodes in your Blueprints will lose their internal C++ references. 
 
