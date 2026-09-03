@@ -1,7 +1,3 @@
-**Exclusive example project for the Middleware Unreal Dualsense Pro - Gold Edition.**
-
-* [Controller Support - Gold Edition | Fab](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)
-* [Exclusive Access Request: Project Sample CommonUI Inputs in UE 5.8](https://forms.gle/aL6y8wthYEZAnuv57)
 
 ### 🎥 YouTube: 
 
