@@ -13,6 +13,15 @@ Due to a structural rename of the core plugin module in these updates, existing 
 
 ---
 
+```
+"Plugins": [
+   {
+      "Name": "GamepadMiddleware",
+      "Enabled": true
+   }
+]
+```
+
 ### Visual Examples
 
 #### Example 1: Gyroscope Node
