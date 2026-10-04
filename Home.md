@@ -40,11 +40,13 @@ To enable hardware recognition for PlayStation controllers, include the followin
 ```
 
 ## 🎓 Tutorials
+
+* [[🕹️ DualSense Adaptive Triggers Tutorial]]: Learn how to Triggers tutorial
+
 * [[⌨️🎮 Unreal Engine 5: Common UI & Enhanced Input Setup Guide]]: This guide explains how to configure Unreal Engine 5's Common UI alongside the Enhanced Input system to achieve real-time controller hot-swapping and dynamic input icon updates.
 
 * [[🎯 Tutorial: Basic Gyro Aim Implementation]]: Learn how to translate raw gyroscope sensor data into high-precision camera controls.
 
-* [[🕹️ DualSense Adaptive Triggers Tutorial]]: Learn how to Triggers tutorial
 
 ## 🛠️ Workflow: Live Haptic Prototyping (Console to Blueprint)
 This complete workflow is detailed in the following guides:
