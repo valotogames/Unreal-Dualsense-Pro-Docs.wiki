@@ -8,7 +8,6 @@
 ### 🎓 Tutorials
 * [[Common UI & Enhanced Input|⌨️🎮 Unreal Engine 5: Common UI & Enhanced Input Setup Guide]]
 * [[Basic Gyro Aim|🎯 Tutorial: Basic Gyro Aim Implementation]]
-* [[Adaptive Triggers in Practice|💣 Prototyping and implementation of adaptive triggers in practice]]
 
 ### 🛠️ Workflow: Haptic Prototyping
 * [[Trigger Effects: Console & HEX|🎮 DualSense Trigger Effects: Console Commands & HEX Reference]]
