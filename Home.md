@@ -44,7 +44,7 @@ To enable hardware recognition for PlayStation controllers, include the followin
 
 * [[🎯 Tutorial: Basic Gyro Aim Implementation]]: Learn how to translate raw gyroscope sensor data into high-precision camera controls.
 
-* [[💣 Prototyping and implementation of adaptive triggers in practice]]: Integrating Adaptive Triggers for Weapons.
+* [💣 Triggers tutorial, download project](https://drive.google.com/file/d/1Ypu6ruRzrUQni4K5WQ8aMXIc-ocVIDFh/view?usp=sharing)
 
 ## 🛠️ Workflow: Live Haptic Prototyping (Console to Blueprint)
 This complete workflow is detailed in the following guides:
