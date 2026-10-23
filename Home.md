@@ -9,9 +9,13 @@ Your complete guide to integrating DualSense™ and DualShock®4 immersive featu
  A detailed document with real-world application projects will be available soon.
 </p>
 
+<p align="center">
+<a target="_blank" href="https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c">
+Go to the official page on the Unreal Engine Marketplace</a>
+</p>
+
 ## 🚀 Getting Started
 
-Go to the official page on the Unreal Engine Marketplace (FAB): **[Middleware v3.10 - FAB](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)**
 
 
 To enable hardware recognition for PlayStation controllers, include the following hardware device definitions in your configuration:
