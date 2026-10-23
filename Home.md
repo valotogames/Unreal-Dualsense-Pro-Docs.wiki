@@ -16,7 +16,19 @@ Go to the official page on the Unreal Engine Marketplace</a>
 
 ## 🚀 Getting Started
 
+### 🎮 Example Project Download (Unreal Engine 5.8)
 
+Get started quickly with our comprehensive example project designed specifically for Unreal Engine 5.8. This project provides fully implemented, production-ready examples for advanced PlayStation controller integration.
+
+* 👆 Touchpad: Precise absolute coordinate tracking, zoom gestures events.
+* 🔊 Audio: Sound routing specifically directed to the controller's built-in speaker.
+* 📳 Haptics: Advanced, high-fidelity haptic feedback for the DualSense.
+* 🧭 Gyroscope & Motion: Motion tracking integration for camera control, steering, or precision aiming.
+* 🔫 Adaptive Triggers: Weapon recoil for DualSense.
+
+[📥Download the UE 5.8 Example Project (.zip)](https://drive.google.com/file/d/1OUxrr16t-mME3Ag3yEj7mxB4a0Xhsi4_/view?usp=drive_link)
+
+## 🕹️ Input Settings
 
 To enable hardware recognition for PlayStation controllers, include the following hardware device definitions in your configuration:
 
