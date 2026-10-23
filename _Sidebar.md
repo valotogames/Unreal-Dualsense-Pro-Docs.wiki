@@ -6,9 +6,8 @@
 * [Get access to a private repository](https://forms.gle/vvCwZrnkHgMpshc48)
 
 ### 🎓 Tutorials
-* [[Common UI & Enhanced Input|⌨️🎮 Unreal Engine 5: Common UI & Enhanced Input Setup Guide]]
-* [[Basic Gyro Aim|🎯 Tutorial: Basic Gyro Aim Implementation]]
 * [[DualSense Adaptive Triggers|🕹️ DualSense Adaptive Triggers Tutorial]]
+* [[Common UI & Enhanced Input|⌨️🎮 Unreal Engine 5: Common UI & Enhanced Input Setup Guide]]
 
 ### 🛠️ Workflow: Haptic Prototyping
 * [[Trigger Effects: Console & HEX|🎮 DualSense Trigger Effects: Console Commands & HEX Reference]]
