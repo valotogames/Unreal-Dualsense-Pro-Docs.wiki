@@ -42,7 +42,8 @@ class FMyCustomDeviceManager : public DeviceManager
 {
 public:
 	using DeviceManager::DeviceManager;
-	/** * Map to track the previous frame's touch state per DeviceID.
+	
+        /** * Map to track the previous frame's touch state per DeviceID.
 	 * Marked as 'mutable' so it can be updated within const methods.
 	 */
 	mutable TMap<int32, bool> DeviceTouchStates;
@@ -50,41 +51,7 @@ public:
 	virtual void TouchpadImpl(FDeviceContext* Context, FInputContext& FrameInput, const FPlatformUserId UserId,
 							  const FInputDeviceId InputDeviceId, float DeltaTime) const override
 	{
-		// --- 1. Basic Touch Mapping (Unreal Message Handler) ---
-		if (Context->bEnableTouch)
-		{
-			bool& bWasTouchDown = DeviceTouchStates.FindOrAdd(InputDeviceId.GetId(), false);
-	
-			if (FrameInput.bIsTouching && !bWasTouchDown)
-			{
-				MessageHandler->OnTouchStarted(nullptr, FVector2D(FrameInput.TouchPosition.X, FrameInput.TouchPosition.Y), 1.0f, FrameInput.TouchId, UserId, InputDeviceId);
-			}
-			else if (FrameInput.bIsTouching && bWasTouchDown)
-			{
-				MessageHandler->OnTouchMoved(FVector2D(FrameInput.TouchPosition.X, FrameInput.TouchPosition.Y), 1.0f, FrameInput.TouchId, UserId, InputDeviceId);
-			}
-			else if (!FrameInput.bIsTouching && bWasTouchDown)
-			{
-				MessageHandler->OnTouchEnded(FVector2D(FrameInput.TouchPosition.X, FrameInput.TouchPosition.Y), FrameInput.TouchId, UserId, InputDeviceId);
-			}
-	
-			bWasTouchDown = FrameInput.bIsTouching;
-		}
-		
-		// --- 2. Gesture Mapping (Two-Finger Scroll) ---
-		if (Context->bEnableGesture)
-		{
-			// Check if exactly 2 fingers are touching the pad
-			if (FrameInput.bIsTouching && FrameInput.TouchFingerCount == 2)
-			{
-				MessageHandler->OnTouchGesture(
-					EGestureEvent::Scroll,
-					ScrollDelta,
-					0.0f,   /* Value / Total movement if needed */
-					false   /* IsInverted */
-				);
-			}
-		}
+		// --- 1. Your implementation touchpad. (Unreal Message Handler) ---
 	}
 
 };
