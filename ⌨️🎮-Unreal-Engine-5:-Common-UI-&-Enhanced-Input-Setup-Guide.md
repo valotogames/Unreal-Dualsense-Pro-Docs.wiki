@@ -4,6 +4,9 @@
 * [Dynamic Common UI Input Icons in Action | Unreal Engine 5 Gameplay](https://youtu.be/R5YlwiOw5qo?si=AXgfnq1us4TN9MTX)
 * [Real-Time Controller Hot-Swapping & Dynamic Common UI](https://youtu.be/CZJjkDJyVzE?si=SRVkvlB0kfPCufym)
 
+
+* [📥Download the Example Project (.zip)](https://drive.google.com/file/d/109lAUyw8JOIwYF0VNh0B7aQbg21zIhtF/view?usp=drive_link)
+
 This guide explains how to configure Unreal Engine 5's Common UI alongside the Enhanced Input system to achieve real-time controller hot-swapping and dynamic input icon updates.
 
 ---
