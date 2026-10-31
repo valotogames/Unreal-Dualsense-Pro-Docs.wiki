@@ -28,6 +28,8 @@ Get started quickly with our comprehensive example project designed specifically
 
 [📥Download the UE 5.8 Example Project (.zip)](https://drive.google.com/file/d/1OUxrr16t-mME3Ag3yEj7mxB4a0Xhsi4_/view?usp=drive_link)
 
+[📥Download the CommonUI Example Project (.zip)](https://drive.google.com/file/d/109lAUyw8JOIwYF0VNh0B7aQbg21zIhtF/view?usp=drive_link)
+
 ## 🕹️ Input Settings
 
 To enable hardware recognition for PlayStation controllers, include the following hardware device definitions in your configuration:
