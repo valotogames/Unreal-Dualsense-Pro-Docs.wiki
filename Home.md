@@ -64,6 +64,8 @@ This complete workflow is detailed in the following guides:
 
 ### 💻 Platforms
 
+* **[[🐧 Linux Custom Hardware Integration]]**
+
 * **[[🍎 macOS Custom Hardware Integration]]**
 
 * **[[🕹️ Extending for Other Platforms (e.g., PlayStation)]]** 
