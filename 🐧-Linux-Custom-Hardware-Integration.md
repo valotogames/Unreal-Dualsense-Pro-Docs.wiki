@@ -146,7 +146,7 @@ public class MyProject : ModuleRules
             "CoreUObject", 
             "Engine", 
             "InputCore",
-            "GamepadMiddleware" // Your middleware module
+            "GamepadMiddleware" // middleware module
         });
 
         // Isolate Linux specific dependencies
