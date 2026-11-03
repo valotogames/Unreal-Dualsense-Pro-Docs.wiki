@@ -163,3 +163,9 @@ public:
 
 IMPLEMENT_PRIMARY_GAME_MODULE(FYoutProject, YoutProject, "YoutProject");
 ```
+
+
+***
+<p align="center">
+  <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki">Back to the home</a>
+</p>
