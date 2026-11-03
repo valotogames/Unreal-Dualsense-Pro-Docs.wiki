@@ -147,7 +147,7 @@ Instead of modifying a singleton inside the middleware, you "inject" your custom
 Example Implementation in your Game Module (`MyProject.cpp`):
 
 ```cpp
-#include "NewDeveloper.h"
+#include "MyProject.h"
 #include "Modules/ModuleManager.h"
 #include "Implementations/Platforms/Others/GamepadHardwareBridge.h"
 #include "Platforms/MacPlatformPolicy.h"
@@ -188,7 +188,7 @@ public class MyProject : ModuleRules
             "CoreUObject", 
             "Engine", 
             "InputCore",
-            "GamepadMiddleware" // Your middleware module
+            "GamepadMiddleware" // middleware module
         });
 
         // Isolate macOS specific dependencies
