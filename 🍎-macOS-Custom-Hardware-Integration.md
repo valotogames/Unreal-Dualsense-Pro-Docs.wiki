@@ -33,7 +33,27 @@ namespace MacPlatformPolicy
         }
         
         void InvalidateHandle(FDeviceContext* Context) { /* hid_close cleanup */ }
-        void ProcessAudioHaptic(FDeviceContext* Context) { /* macOS audio haptics logic */ }
+        
+        /* macOS audio haptics Bluetooth */
+        void ProcessAudioHaptic(FDeviceContext* Context) {
+            hid_device* DeviceHandle = static_cast<hid_device*>(Context->Handle);
+            if (!Context || !DeviceHandle)
+            {
+                return;
+            }
+        
+            if (Context->ConnectionType != EDSDeviceConnection::Bluetooth)
+            {
+                return;
+            }
+        
+            constexpr size_t BufferSize = sizeof(Context->BufferHapitcs);
+            int BytesWritten = hid_write(DeviceHandle, Context->BufferHapitcs, BufferSize);
+            if (BytesWritten < 0)
+            {
+                // Log error handling
+            }
+        }
         
         // Additional Mac-specific configuration steps
         void ConfigureFeatures(FDeviceContext* Context) {
