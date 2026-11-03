@@ -48,10 +48,12 @@ public:
 	 */
 	mutable TMap<int32, bool> DeviceTouchStates;
 	    
-	virtual void TouchpadImpl(FDeviceContext* Context, FInputContext& FrameInput, const FPlatformUserId UserId,
-							  const FInputDeviceId InputDeviceId, float DeltaTime) const override
+	
+	void DeviceManager::TouchpadImpl(FDeviceContext* Context, FInputContext& FrameInput, const FPlatformUserId UserId,
+	                                 const FInputDeviceId InputDeviceId, float DeltaTime) const
 	{
 		// --- 1. Your implementation touchpad. (Unreal Message Handler) ---
+		MessageHandler.Get().OnTouchStarted(nullptr, FVector2D(FrameInput.TouchPosition.X, FrameInput.TouchPosition.Y), 1.f, 0, UserId, InputDeviceId);
 	}
 
 };
@@ -80,9 +82,9 @@ IMPLEMENT_PRIMARY_GAME_MODULE( FMyProject, MyProject, "MyProject" );
 3. Build Configuration
    Ensure your project's Build.cs includes the middleware module and enables C++20 support:
 ```csharp
-public class NewDeveloper : ModuleRules
+public class MyProject : ModuleRules
 {
-    public NewDeveloper(ReadOnlyTargetRules Target) : base(Target)
+    public MyProject(ReadOnlyTargetRules Target) : base(Target)
     {
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
         
