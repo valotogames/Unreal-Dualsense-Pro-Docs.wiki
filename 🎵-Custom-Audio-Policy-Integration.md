@@ -65,7 +65,6 @@ The **Audio Registry** implements the `IAudioDevice` interface and manages the l
 #pragma once
 
 #include "GCore/Templates/TAudioDeviceRegistry.h"
-#include "Implementations/Platforms/YourPlatform/Policies/PlatformAudioPolicy.h"
 #include "Helpers/DualSenseLog.h"
 #include <unordered_map>
 #include <memory>
