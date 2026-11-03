@@ -70,6 +70,10 @@ This complete workflow is detailed in the following guides:
 
 * **[[🕹️ Extending for Other Platforms (e.g., PlayStation)]]** 
 
+### 🎵 Audio
+
+* **[[🎵 Custom Audio Policy Integration]]** 
+
 ***
 <p align="center">
   <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs">Back to the Main Repository</a>
