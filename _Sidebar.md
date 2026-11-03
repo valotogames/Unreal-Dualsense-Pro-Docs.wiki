@@ -15,8 +15,8 @@
 
 ### 🧩 Extending Middleware
 * [[Custom Device Logic|💉 Injecting Custom Device Logic (Custom DeviceManager)]]
-* [[Extending for Other Platforms (e.g., PlayStation)|🕹️ Extending for Other Platforms (e.g., PlayStation)]]
 * [[Extending for MacOS Platforms|🍎 macOS Custom Hardware Integration]]
+* [[Extending for Other Platforms (e.g., PlayStation)|🕹️ Extending for Other Platforms (e.g., PlayStation)]]
 
 ### ⚠ Breaking Changes
 * [[⚠ Breaking Changes (v1, v2, v3)|⚠ Breaking Changes: Core Module Rename (v3.1.0 & v2.7.0)]]
