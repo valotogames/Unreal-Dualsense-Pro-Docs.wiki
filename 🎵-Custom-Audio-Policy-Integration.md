@@ -1,4 +1,4 @@
-The "Unreal DualSense Middleware" project employs a decoupled, policy-based architecture (Policy-Based Design) for both hardware communication and the routing of audio and haptics. By default, the project includes a pre-configured and fully implemented WASAPI backend for the Windows platform.
+The Middleware project employs a decoupled, policy-based architecture (Policy-Based Design) for both hardware communication and the routing of audio and haptics. By default, the project includes a pre-configured and fully implemented WASAPI backend for the Windows platform.
 
 Creating a custom policy and an audio registry is only necessary if you wish to extend haptic feedback support to other platforms (such as CoreAudio on macOS or ALSA on Linux) without needing to modify the engine's original source code. Provided below is a generic template for integrating your own platform.
 
