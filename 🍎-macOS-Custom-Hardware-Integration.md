@@ -51,7 +51,7 @@ namespace MacPlatformPolicy
         
         void Write(FDeviceContext* Context) { /* macOS hid_write implementation */
             size_t InReportLength = Context->DeviceType == EDSDeviceType::DualShock4 ? 32 : 74;
-	    size_t OutputReportLength = Context->ConnectionType == EDSDeviceConnection::Bluetooth ? 78 : InReportLength;
+	        size_t OutputReportLength = Context->ConnectionType == EDSDeviceConnection::Bluetooth ? 78 : InReportLength;
         }
         
         bool CreateHandle(FDeviceContext* Context) {
