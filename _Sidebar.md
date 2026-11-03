@@ -14,11 +14,19 @@
 * [[Managing Triggers with Data Tables|💥 Managing Custom Triggers with Data Tables]]
 
 ### 🧩 Extending Middleware
+
+#### 🎮 Inputs
 * [[Custom Device Logic|💉 Injecting Custom Device Logic (Custom DeviceManager)]]
+
+#### 💻 Platforms
 * [[Extending for MacOS Platforms|🍎 macOS Custom Hardware Integration]]
+* [[Extending for Linux Platform|🐧 Linux Custom Hardware Integration ]]
 * [[Extending for Other Platforms (e.g., PlayStation)|🕹️ Extending for Other Platforms (e.g., PlayStation)]]
 
+#### 🎵 Audio
+* [[Audio Policy Integration|🎵 Custom Audio Policy Integration]]
+
 ### ⚠ Breaking Changes
-* [[⚠ Breaking Changes (v1, v2, v3)|⚠ Breaking Changes: Core Module Rename (v3.1.0 & v2.7.0)]]
+* [[Breaking Changes (v1, v2, v3)|⚠ Breaking Changes: Core Module Rename (v3.1.0 & v2.7.0)]]
 ---
 [⬅️ Back to Main Repository](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs)
