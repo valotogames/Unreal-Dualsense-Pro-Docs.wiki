@@ -56,9 +56,15 @@ This complete workflow is detailed in the following guides:
 
 * **[[🎮 DualSense Trigger Effects: Console Commands & HEX Reference]]:** Learn to find and test effects using the console.
 
-## 🧩 Extending Middleware
+## 🧩 Extending Middleware 
+
+### 🎮 Inputs
 
 * **[[💉 Injecting Custom Device Logic (Custom DeviceManager)]]** 
+
+### 💻 Platforms
+
+* **[[🍎 macOS Custom Hardware Integration]]**
 
 * **[[🕹️ Extending for Other Platforms (e.g., PlayStation)]]** 
 
