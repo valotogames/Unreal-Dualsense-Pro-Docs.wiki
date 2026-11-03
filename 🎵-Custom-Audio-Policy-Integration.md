@@ -1,5 +1,6 @@
+The "Unreal DualSense Middleware" project employs a decoupled, policy-based architecture (Policy-Based Design) for both hardware communication and the routing of audio and haptics. By default, the project includes a pre-configured and fully implemented WASAPI backend for the Windows platform.
 
-The Gamepad Middleware uses a decoupled architecture not just for hardware I/O, but also for Audio and Haptics. By implementing a custom Audio Policy and Registry, you can route the haptic feedback audio data using your preferred platform backend (e.g., ALSA, WASAPI, CoreAudio) without modifying the core engine code.
+Creating a custom policy and an audio registry is only necessary if you wish to extend haptic feedback support to other platforms (such as CoreAudio on macOS or ALSA on Linux) without needing to modify the engine's original source code. Provided below is a generic template for integrating your own platform.
 
 ## 1. The Audio Hardware Policy
 
