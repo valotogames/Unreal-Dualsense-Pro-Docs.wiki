@@ -138,17 +138,17 @@ private:
 
 Finally, inject both your Custom Hardware Platform **and** your Custom Audio Registry at the application startup. This overrides the default middleware behavior completely.
 
-Update your Game Module (`YoutProject.cpp`) to inject the generic audio backend alongside your generic hardware policy:
+Update your Game Module (`YourProject.cpp`) to inject the generic audio backend alongside your generic hardware policy:
 
 ```cpp
-#include "YoutProject.h"
+#include "YourProject.h"
 #include "Modules/ModuleManager.h"
 #include "Implementations/Platforms/Others/GamepadHardwareBridge.h"
 #include "Platforms/YourPlatformPolicy.h"
 #include "Platforms/PlatformAudioRegistry.h"
 #include <memory>
 
-class FYoutProject : public FDefaultGameModuleImpl {
+class FYourProject : public FDefaultGameModuleImpl {
 public:
     virtual void StartupModule() override {
         // Create custom hardware and audio implementations
@@ -158,11 +158,11 @@ public:
         // Inject BOTH hardware and audio into the middleware bridge
         FGamepadHardwareBridge::InjectHardwarePlatform(std::move(CustomPlatform), std::move(CustomAudio));
         
-        UE_LOG(LogTemp, Log, TEXT("YoutProject Module: Custom Hardware & Audio Policies Injected."));
+        UE_LOG(LogTemp, Log, TEXT("YourProject Module: Custom Hardware & Audio Policies Injected."));
     }
 };
 
-IMPLEMENT_PRIMARY_GAME_MODULE(FYoutProject, YoutProject, "YoutProject");
+IMPLEMENT_PRIMARY_GAME_MODULE(FYourProject, YourProject, "YourProject");
 ```
 
 
