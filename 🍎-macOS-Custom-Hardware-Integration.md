@@ -14,25 +14,52 @@ Below is an example policy structure based on a macOS implementation:
 #include <vector>
 // Include your middleware types (FDeviceContext, etc.)
 
-namespace MacPlatformPolicy 
+namespace MacPlatformPolicy
 {
     struct FMacHardware
     {
         FMacHardware() = default;
+        
+        void Detect(std::vector<FDeviceContext>& Devices) { /* macOS hid_enumerate implementation */ }
+        void InvalidateHandle(FDeviceContext* Context) { /* hid_close cleanup */ }
 
         // Implementation of the required Hardware Policy methods for macOS
-        void Read(FDeviceContext* Context) { /* macOS hid_read implementation */ }
-        void Write(FDeviceContext* Context) { /* macOS hid_write implementation */ }
-        void Detect(std::vector<FDeviceContext>& Devices) { /* macOS hid_enumerate implementation */ }
+        void Read(FDeviceContext* Context) { /* macOS hid_read implementation */
+            hid_device* DeviceHandle = static_cast<hid_device*>(Context->Handle);
+
+            // Check if the DeviceType and ConnectionType are correct before attempting to read
+            // only read the full report length for DS4 over Bluetooth, because it has a larger input report size
+            if (Context->ConnectionType == EDSDeviceConnection::Bluetooth && Context->DeviceType == EDSDeviceType::DualShock4)
+            {
+                constexpr size_t InputReportLength = 547;
+                int BytesRead = hid_read(Context->Handle, Context->BufferDS4, InputReportLength);
+                if (BytesRead < 0)
+                {
+                    Context->IsConnected = false;
+                }
+            }
+            else
+            {
+                const size_t InputBufferSize = Context->ConnectionType == EDSDeviceConnection::Bluetooth ? 78 : 64;
+                int BytesRead = hid_read(Context->Handle, Context->Buffer, InputBufferSize);
+                if (BytesRead < 0)
+                {
+                    Context->IsConnected = false;
+                }
+            }
+        }
         
-        bool CreateHandle(FDeviceContext* Context) { 
+        void Write(FDeviceContext* Context) { /* macOS hid_write implementation */
+            size_t InReportLength = Context->DeviceType == EDSDeviceType::DualShock4 ? 32 : 74;
+	    size_t OutputReportLength = Context->ConnectionType == EDSDeviceConnection::Bluetooth ? 78 : InReportLength;
+        }
+        
+        bool CreateHandle(FDeviceContext* Context) {
             // e.g., hid_open_path(Context->Path.c_str());
             
             ConfigureFeatures(Context); // Call to configure features after handle creation
-            return true; 
+            return true;
         }
-        
-        void InvalidateHandle(FDeviceContext* Context) { /* hid_close cleanup */ }
         
         /* macOS audio haptics Bluetooth */
         void ProcessAudioHaptic(FDeviceContext* Context) {
