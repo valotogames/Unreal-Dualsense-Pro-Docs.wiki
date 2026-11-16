@@ -1,0 +1,1 @@
+🔐 License Panel | License Generation — Controller Support v1, v2 and v3
