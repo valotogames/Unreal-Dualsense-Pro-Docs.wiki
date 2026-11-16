@@ -1,12 +1,11 @@
+## 🔐 License Generation — Controller Support v1, v2 and v3
 
-## 🔐 Production Build & DRM Notice
-To protect the intellectual property of this middleware and enforce our seat-based licensing model, the final game compilation (Shipping Build) now features an integrated DRM (Digital Rights Management) solution created entirely by the seller [valoto.games](https://valoto.games/).
-
-Pricing: Generating a license for the final build incurs no additional costs for commercial license holders. However, users who acquired the free version of the plugin will need to purchase a commercial license to unlock final build generation.
+Privacy Notice: Our DRM system is designed to protect both our intellectual property and your privacy. No personal data, hardware identifiers, or telemetry are collected or stored in your final compiled game (Shipping Build). Please read our full [Privacy Policy for DRM](https://gist.github.com/rafaelvaloto/cd037afbdcb69d179439d11d2edb4572) before generating your license.
 
 This custom DRM implementation fully complies with the [Fab EULA requirements](https://www.fab.com/eula).
 
-## 🔐 License Panel
+The Middleware unreal dualsense is strictly distributed under a seat-based licensing model to protect the intellectual property of the architecture. To package your final game (Production Build), you must generate a specific license through our dedicated panel.
+
 
 ### Step 1: Access the Licensing Panel
 Go to the official licensing panel: [https://license-panel.rafael-valoto.workers.dev/](https://license-panel.rafael-valoto.workers.dev/)
