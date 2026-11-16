@@ -1,10 +1,10 @@
 
 ## 🔐 Production Build & DRM Notice
-To protect the intellectual property of this middleware and enforce our seat-based licensing model, the final game compilation (Shipping Build) now features an integrated DRM (Digital Rights Management) solution created entirely by the seller (Valoto Games).
+To protect the intellectual property of this middleware and enforce our seat-based licensing model, the final game compilation (Shipping Build) now features an integrated DRM (Digital Rights Management) solution created entirely by the seller [valoto.games](https://valoto.games/).
 
 Pricing: Generating a license for the final build incurs no additional costs for commercial license holders. However, users who acquired the free version of the plugin will need to purchase a commercial license to unlock final build generation.
 
-This custom DRM implementation fully complies with the Fab EULA requirements.
+This custom DRM implementation fully complies with the [Fab EULA requirements](https://www.fab.com/eula).
 
 ## 🔐 License Panel
 
