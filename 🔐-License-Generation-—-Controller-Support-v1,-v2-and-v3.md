@@ -42,3 +42,9 @@ LinuxZip=(FilePath="C:/Users/UseName/Downloads/GamepadCore-linux-x64-dev.zip")
 ```
 
 After these steps, you can safely package your final game using the Unreal Build Tool (UBT). The compiled core will silently validate the project name internally, ensuring compatibility with professional CI/CD server farms while protecting the middleware's source code.
+
+
+***
+<p align="center">
+  <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki">Back to the home</a>
+</p>
