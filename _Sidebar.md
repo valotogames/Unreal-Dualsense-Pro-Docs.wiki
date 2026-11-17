@@ -3,7 +3,6 @@
 ### 🚀 Getting Started
 * [[Home|Home]]
 * [Download on FAB](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)
-* [Get access to a private repository](https://forms.gle/vvCwZrnkHgMpshc48)
 
 ### 🎓 Tutorials
 * [[DualSense Adaptive Triggers|🕹️ DualSense Adaptive Triggers Tutorial]]
@@ -25,6 +24,9 @@
 
 #### 🎵 Audio
 * [[Audio Policy Integration|🎵 Custom Audio Policy Integration]]
+
+### 🚀 Production Build (Shipping)
+* [[🔐 License Generation|🔐 License Generation — Controller Support v1, v2 and v3]]
 
 ### ⚠ Breaking Changes
 * [[Breaking Changes (v1, v2, v3)|⚠ Breaking Changes: Core Module Rename (v3.1.0 & v2.7.0)]]
