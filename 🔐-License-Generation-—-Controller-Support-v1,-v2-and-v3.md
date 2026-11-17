@@ -23,7 +23,7 @@ Wait a few minutes while the system compiles your exclusive `GamepadCore` librar
 <img width="420" height="371" alt="download-production-files" src="https://github.com/user-attachments/assets/28982552-329f-4946-aca9-9462845c18f9" />
 
 ### Step 4: Import Files into Unreal Engine
-Extract the downloaded binaries into your project's plugin directory.
+Extract the downloaded binaries into your project's plugin directory. `Project Settings > Plugins > Gamepad Middleware`
 
 <img width="1515" height="307" alt="Import-Download-Files" src="https://github.com/user-attachments/assets/a39bb0a1-b930-472f-95dc-0f09840d867a" />
 
