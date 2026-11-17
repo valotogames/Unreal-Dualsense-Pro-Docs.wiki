@@ -80,6 +80,13 @@ This complete workflow is detailed in the following guides:
 
 * **[[🎵 Custom Audio Policy Integration]]** 
 
+
+## 🚀 Production Build (Shipping)
+
+To learn how to generate your production license and safely import the binaries to package your final game (Shipping Build) with the Unreal Build Tool (UBT), please read the complete guide:
+
+🔗 **[Read the Full License Generation Guide](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki/%F0%9F%94%90-License-Generation-%E2%80%94-Controller-Support-v1,-v2-and-v3)**
+
 ***
 <p align="center">
   <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs">Back to the Main Repository</a>
