@@ -15,7 +15,13 @@ Go to the official licensing panel: [https://license-panel.rafael-valoto.workers
 ### Step 2: Request the License
 Enter your required project details into the panel. You will need your Fab Order ID. Once submitted, our GitHub Actions pipeline will dynamically inject a cryptographic watermark with your Unreal Engine Project Name directly into the C++ binaries during compilation.
 
+If it's the first time you're generating the build, a message will appear asking you to wait until the purchase order is confirmed. This process is manual, so it may take a little while.
+
+If you'd like to receive the confirmation by email, enter your email address in the field.
+
 <img width="421" height="185" alt="request-for-approval-of-order-ID" src="https://github.com/user-attachments/assets/f100c3b7-c3ca-4edb-bc45-d16787eb6577" />
+
+After the purchase order is confirmed, you will need to re-enter your details to generate the license, just like in step three.
 
 ### Step 3: Download Production Binaries
 Wait a few minutes while the system compiles your exclusive `GamepadCore` libraries. Once the build finishes, download the generated `.zip` files containing the production binaries for your target platforms. 
@@ -26,20 +32,6 @@ Wait a few minutes while the system compiles your exclusive `GamepadCore` librar
 Extract the downloaded binaries into your project's plugin directory. `Project Settings > Plugins > Gamepad Middleware`
 
 <img width="1515" height="307" alt="Import-Download-Files" src="https://github.com/user-attachments/assets/a39bb0a1-b930-472f-95dc-0f09840d867a" />
-
-### Step 5: Configure the Input Settings
-Open your Unreal Engine project and add the generated License Key and the local paths to the downloaded production zip files into your configuration file.
-
-```ini
-[GamepadMiddleware]
-Gamepad_LicenseKey=Your License Key
-
-[/Script/GamepadMiddlewareEditor.GamepadMiddlewareEditorSettings]
-LicenseKey=Your License Key
-FreeBSDZip=(FilePath="C:/Users/UseName/Downloads/GamepadCore-freebsd-x64-prod.zip")
-WindowsZip=(FilePath="C:/Users/UseName/Downloads/GamepadCore-windows-x64-dev.zip")
-LinuxZip=(FilePath="C:/Users/UseName/Downloads/GamepadCore-linux-x64-dev.zip")
-```
 
 After these steps, you can safely package your final game using the Unreal Build Tool (UBT). The compiled core will silently validate the project name internally, ensuring compatibility with professional CI/CD server farms while protecting the middleware's source code.
 
