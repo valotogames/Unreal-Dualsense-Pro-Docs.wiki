@@ -49,7 +49,7 @@ public:
 	mutable TMap<int32, bool> DeviceTouchStates;
 	    
 	
-	void DeviceManager::TouchpadImpl(FDeviceContext* Context, FInputContext& FrameInput, const FPlatformUserId UserId,
+	void DeviceManager::TouchpadImpl(FInputContext& FrameInput, const FPlatformUserId UserId,
 	                                 const FInputDeviceId InputDeviceId, float DeltaTime) const
 	{
 		// --- 1. Your implementation touchpad. (Unreal Message Handler) ---
