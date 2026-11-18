@@ -43,19 +43,86 @@ class FMyCustomDeviceManager : public DeviceManager
 public:
 	using DeviceManager::DeviceManager;
 	
-        /** * Map to track the previous frame's touch state per DeviceID.
+    /** * Map to track the previous frame's touch state per DeviceID.
 	 * Marked as 'mutable' so it can be updated within const methods.
 	 */
 	mutable TMap<int32, bool> DeviceTouchStates;
-	    
 	
+	// --- Touchpad implementation ---
 	void DeviceManager::TouchpadImpl(FInputContext& FrameInput, const FPlatformUserId UserId,
 	                                 const FInputDeviceId InputDeviceId, float DeltaTime) const
 	{
-		// --- 1. Your implementation touchpad. (Unreal Message Handler) ---
-		MessageHandler.Get().OnTouchStarted(nullptr, FVector2D(FrameInput.TouchPosition.X, FrameInput.TouchPosition.Y), 1.f, 0, UserId, InputDeviceId);
-	}
+		FDeviceRegistry* Registry = FDeviceRegistry::Get();
+		if (!Registry)
+		{
+			return;
+		}
 
+		auto LibraryInstance = Registry->GetLibraryInstance(InputDeviceId);
+		if (!LibraryInstance)
+		{
+			return;
+		}
+
+		auto TouchLibraryInstance = LibraryInstance->GetIGamepadTouch();
+		if (!TouchLibraryInstance)
+		{
+			return;
+		}
+		
+		// --- 1. Touch Handling ---
+		if (TouchLibraryInstance->IsEnabledTouch() && !TouchLibraryInstance->IsEnabledGesture())
+		{
+            // --- 1. Your implementation touchpad. (Unreal Message Handler) ---
+		    MessageHandler.Get().OnTouchStarted(nullptr, FVector2D(FrameInput.TouchPosition.X, FrameInput.TouchPosition.Y), 1.f, 0, UserId, InputDeviceId);
+        }
+		
+		// --- 2. Gesture Mapping (Two-Finger Zoom) ---
+		if (TouchLibraryInstance->IsEnabledGesture() && PluginSettings::GestureEvent == EGamepadGestureEvent::Zoom){}
+    }
+
+    // --- Device Property Events ---
+	void DeviceManager::SetDeviceProperty(int32 ControllerId, const FInputDeviceProperty* Property)
+	{
+		if (!Property)
+		{
+			return;
+		}
+    }
+    
+    // --- Gyroscope, Accel, Tilt ---
+    void DeviceManager::SensorsImpl(FInputContext& FrameInput, const FPlatformUserId UserId, const FInputDeviceId InputDeviceId, float DeltaTime) const
+	{
+		FDeviceRegistry* Registry = FDeviceRegistry::Get();
+		if (!Registry)
+		{
+			return;
+		}
+
+		auto LibraryInstance = Registry->GetLibraryInstance(InputDeviceId);
+		if (!LibraryInstance)
+		{
+			return;
+		}
+
+		auto SensorLibraryInstance = LibraryInstance->GetIGamepadSensors();
+		if (!SensorLibraryInstance)
+		{
+			return;
+		}
+
+		if (!SensorLibraryInstance->IsEnabledMotionSensor())
+		{
+			return;
+		}
+    
+        // Your Logic Proccessing the sensor data and sending it to Unreal's message handler
+        // Example:
+        // FQuat UnrealTilt = ...;
+        // FQuat UnrealGyro = ...;
+        // FVector UnrealAccel = ...;
+        // MessageHandler.Get().OnMotionDetected(UnrealTilt, UnrealGyro, RawSensorQuat.GetUpVector(), UnrealAccel, UserId, InputDeviceId);
+    }
 };
 
 ```
