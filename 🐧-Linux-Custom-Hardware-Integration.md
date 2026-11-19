@@ -10,6 +10,18 @@ The primary advantage of this architecture is that you do not need to modify the
 Low-level hardware communication is abstracted through a Template-Policy system. To add Linux support, you create a C++ struct in your project that implements the required hardware methods (`Read`, `Write`, `Detect`, etc.) utilizing the SDL HIDAPI wrapper (`SDL_hidapi.h`).
 
 Below is an example policy structure based on a Linux/SDL implementation:
+```.ini
+; add linux platform .uproject
+"Plugins": [
+	{
+		"Name": "GamepadMiddleware",
+		"Enabled": true,
+		"SupportedTargetPlatforms": [
+			"Mac"
+		]
+	}
+]
+```
 
 ```cpp
 #pragma once
