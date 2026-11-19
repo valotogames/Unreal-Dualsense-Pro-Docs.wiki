@@ -17,7 +17,7 @@ Below is an example policy structure based on a Linux/SDL implementation:
 		"Name": "GamepadMiddleware",
 		"Enabled": true,
 		"SupportedTargetPlatforms": [
-			"Mac"
+			"Linux"
 		]
 	}
 ]
