@@ -5,6 +5,20 @@ The primary advantage is that you do not need to modify the middleware source co
 
 1. Implementation via Hardware Policy
    Low-level hardware communication is abstracted through a Template-Policy system. To add a new platform, you create a simple C++ struct in your project that implements the required hardware methods (Read, Write, Detect, etc.).
+
+```.ini
+; add playstation platform .uproject
+"Plugins": [
+	{
+		"Name": "GamepadMiddleware",
+		"Enabled": true,
+		"SupportedTargetPlatforms": [
+			"..."
+		]
+	}
+]
+```
+
 ```cpp
 #pragma once
 #include "CoreMinimal.h"
