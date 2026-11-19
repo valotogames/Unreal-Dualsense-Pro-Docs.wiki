@@ -23,10 +23,14 @@ If you want your custom manager to support native Unreal features, ensure it imp
 
 ```
 "Plugins": [
-   {
-      "Name": "GamepadMiddleware",
-      "Enabled": true
-   }
+    ...
+    {
+        "Name": "GamepadMiddleware",
+        "Enabled": true,
+        "SupportedTargetPlatforms": [
+	    "Win64"
+	]
+    }
 ]
 ```
 
