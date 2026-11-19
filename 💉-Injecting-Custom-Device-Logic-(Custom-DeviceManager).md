@@ -22,15 +22,15 @@ If you want your custom manager to support native Unreal features, ensure it imp
 ### Custom implementation example:
 
 ```.ini
-	"Plugins": [
-		{
-			"Name": "GamepadMiddleware",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64"
-			]
-		}
-    ]
+"Plugins": [
+	{
+		"Name": "GamepadMiddleware",
+		"Enabled": true,
+		"SupportedTargetPlatforms": [
+			"Win64"
+		]
+	}
+]
 ```
 
 1. Create your custom class inheriting from `DeviceManager`:
