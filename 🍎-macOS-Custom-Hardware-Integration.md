@@ -8,6 +8,19 @@ Low-level hardware communication is abstracted through a Template-Policy system.
 
 Below is an example policy structure based on a macOS implementation:
 
+```.ini
+; add macos platform .uproject
+"Plugins": [
+	{
+		"Name": "GamepadMiddleware",
+		"Enabled": true,
+		"SupportedTargetPlatforms": [
+			"Mac"
+		]
+	}
+]
+```
+
 ```cpp
 #pragma once
 #include "CoreMinimal.h"
