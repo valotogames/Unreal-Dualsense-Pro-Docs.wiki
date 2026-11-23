@@ -52,7 +52,7 @@ public:
 	mutable TMap<int32, bool> DeviceTouchStates;
 	
 	// --- Touchpad implementation ---
-	void DeviceManager::TouchpadImpl(FInputContext& FrameInput, const FPlatformUserId UserId,
+	void FMyCustomDeviceManager::TouchpadImpl(FInputContext& FrameInput, const FPlatformUserId UserId,
 	                                 const FInputDeviceId InputDeviceId, float DeltaTime) const
 	{
 		FDeviceRegistry* Registry = FDeviceRegistry::Get();
@@ -85,7 +85,7 @@ public:
     }
 
     // --- Device Property Events ---
-	void DeviceManager::SetDeviceProperty(int32 ControllerId, const FInputDeviceProperty* Property)
+	void FMyCustomDeviceManager::SetDeviceProperty(int32 ControllerId, const FInputDeviceProperty* Property)
 	{
 		if (!Property)
 		{
@@ -94,7 +94,7 @@ public:
     }
     
     // --- Gyroscope, Accel, Tilt ---
-    void DeviceManager::SensorsImpl(FInputContext& FrameInput, const FPlatformUserId UserId, const FInputDeviceId InputDeviceId, float DeltaTime) const
+    void FMyCustomDeviceManager::SensorsImpl(FInputContext& FrameInput, const FPlatformUserId UserId, const FInputDeviceId InputDeviceId, float DeltaTime) const
 	{
 		FDeviceRegistry* Registry = FDeviceRegistry::Get();
 		if (!Registry)
