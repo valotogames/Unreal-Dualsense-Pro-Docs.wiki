@@ -19,6 +19,9 @@ Go to the official page on the Unreal Engine Marketplace</a>
 
 ## 🚀 Getting Started
 
+> 📦 **Engine Compatibility:**  
+> Compatible with **Unreal Engine 5.2 through 5.8** (Windows, Linux, macOS).
+
 ### 🎮 Example Project Download (Unreal Engine 5.8)
 
 Get started quickly with our comprehensive example project designed specifically for Unreal Engine 5.8. This project provides fully implemented, production-ready examples for advanced PlayStation controller integration.
