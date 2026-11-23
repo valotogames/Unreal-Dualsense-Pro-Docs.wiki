@@ -35,7 +35,7 @@ Get started quickly with our comprehensive example project designed specifically
 
 ## 🕹️ Input Settings
 
-To enable hardware recognition for PlayStation controllers, include the following hardware device definitions in your configuration:
+To enable hardware recognition for PlayStation controllers, include the following hardware device definitions in your configuration `DefaultInput.ini`
 
 ```.ini
 ; Windows platform
