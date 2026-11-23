@@ -6,9 +6,6 @@
 <p align="center">
 Your complete guide to integrating DualSense™ and DualShock®4 immersive features into your Unreal Engine projects.</p>
 <p align="center">
- A detailed document with real-world application projects will be available soon.
-</p>
-<p align="center">
   <a target="_blank" href="https://discord.gg/6x5NQMqTK" style="text-decoration: none; font-size: 16px;">
     <img src="https://img.icons8.com/color/48/000000/discord-logo.png" alt="Discord" width="24" height="24" style="vertical-align: middle; margin-right: 8px;"/>
     <b>Join our Discord server!</b>
