@@ -12,16 +12,17 @@ Go to the official licensing panel: [https://license-panel.rafael-valoto.workers
 
 <img width="1100" height="670" alt="License-Panel" src="https://github.com/user-attachments/assets/5e5ae8de-3f5a-4a9c-b68a-3401862891c8" />
 
-### Step 2: Request the License
-Enter your required project details into the panel. You will need your Fab Order ID. Once submitted, our GitHub Actions pipeline will dynamically inject a cryptographic watermark with your Unreal Engine Project Name directly into the C++ binaries during compilation.
+### Step 2: Request the License & One-Time Order Verification
 
-If it's the first time you're generating the build, a message will appear asking you to wait until the purchase order is confirmed. This process is manual, so it may take a little while.
+Enter your required project details into the panel. You will need your **Fab Order ID**.
 
-If you'd like to receive the confirmation by email, enter your email address in the field.
+> ℹ️ **One-Time Account Activation:**  
+> Because Fab does not currently provide an automated order verification API for creators, first-time Order IDs undergo a **one-time manual confirmation** to securely link your commercial seat. 
+> - This review is performed **only once** per purchase order (typically approved within 2–12 hours).
+> - You can provide your email in the panel to receive an automatic notification as soon as your order is verified.
+> - **Once approved, all future binary generations and project updates are 100% automated, instantaneous, and run directly via our GitHub Actions pipeline.**
 
 <img width="421" height="185" alt="request-for-approval-of-order-ID" src="https://github.com/user-attachments/assets/f100c3b7-c3ca-4edb-bc45-d16787eb6577" />
-
-After the purchase order is confirmed, you will need to re-enter your details to generate the license, just like in step three.
 
 ### Step 3: Download Production Binaries
 Wait a few minutes while the system compiles your exclusive `GamepadCore` libraries. Once the build finishes, download the generated `.zip` files containing the production binaries for your target platforms. 
