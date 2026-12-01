@@ -22,6 +22,22 @@ Go to the official page on the Unreal Engine Marketplace</a>
 > 📦 **Engine Compatibility:**  
 > Compatible with **Unreal Engine 5.2 through 5.8** (Windows, Linux, macOS).
 
+### ⚡ Quick Start Project: Real-Time Triggers & Force Feedback
+
+Get hands-on in under 60 seconds. Download our pre-configured interactive testbed designed to let you feel Adaptive Triggers live-tuning, native Unreal Force Feedback curves, and controller hot-swapping directly in the Editor (PIE) without writing code or restarting the engine.
+
+* 🎯 **Real-Time Trigger Prototyping:** Switch between Automatic Gun, Machine, and Resistance modes and tweak stiffness/frequencies live while holding the controller.
+* ⚙️ **Native Curve-Based Vibration:** Experience standard `UForceFeedbackEffect` curves and direct motor vibration integrated into Unreal Engine's native systems.
+* 💡 **Dynamic Lightbar Color:** Change and trigger DualSense™ and DualShock®4 RGB LEDs dynamically on game events.
+* 🔌 **Seamless Hot-Swapping:** Disconnect and reconnect DualSense or DualShock 4 controllers mid-game with zero crashes or editor freezes.
+
+
+📥 **[Download the Quick Starter Project (.zip)](https://drive.google.com/file/d/1rJAei4FxjmwSmKY2sDgh00zI42VWvw8r/view?usp=drive_link)**
+
+🎓 **[Tutorial Quick Start Project - Follow along with the tutorial](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki/%F0%9F%8E%93-Tutorial-Quick-Start-Project)** 
+
+---
+
 ### 🎮 Example Project Download (Unreal Engine 5.8)
 
 Get started quickly with our comprehensive example project designed specifically for Unreal Engine 5.8. This project provides fully implemented, production-ready examples for advanced PlayStation controller integration.
