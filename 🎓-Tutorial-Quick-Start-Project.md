@@ -86,3 +86,8 @@ In the **Details** panel on the right, locate the **`Dual Sense`** section:
 You can disconnect the USB cable or power off Bluetooth at any time during this live test:
 * **Automatic Detection:** The middleware captures native engine connection events and transfers runtime input state automatically.
 * **Zero Crashes:** Hot-swapping between a black DualSense, a white DualSense, or a DualShock 4 requires no editor restart, ensuring continuous gameplay testing.
+
+***
+<p align="center">
+  <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki">Back to the home</a>
+</p>
