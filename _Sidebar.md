@@ -6,7 +6,6 @@
 
 ### 🎓 Tutorials
 * [[Quick Start Project|🎓 Tutorial Quick Start Project]]
-* [[DualSense Adaptive Triggers|🕹️ DualSense Adaptive Triggers Tutorial]]
 * [[Common UI & Enhanced Input|⌨️🎮 Unreal Engine 5: Common UI & Enhanced Input Setup Guide]]
 
 ### 🛠️ Workflow: Haptic Prototyping
