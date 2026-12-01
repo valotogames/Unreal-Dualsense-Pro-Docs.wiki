@@ -5,6 +5,7 @@
 * [Download on FAB](https://www.fab.com/listings/d0836635-91a8-42cb-a78f-d34456cc042c)
 
 ### 🎓 Tutorials
+* [[Quick Start Project|🎓 Tutorial Quick Start Project]]
 * [[DualSense Adaptive Triggers|🕹️ DualSense Adaptive Triggers Tutorial]]
 * [[Common UI & Enhanced Input|⌨️🎮 Unreal Engine 5: Common UI & Enhanced Input Setup Guide]]
 
