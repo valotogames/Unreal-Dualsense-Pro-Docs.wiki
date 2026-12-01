@@ -22,14 +22,6 @@ Enter your required project details into the panel. You will need your **Fab Ord
 > - This review is performed **only once** per purchase order (typically approved within 2–12 hours).
 > - You can provide your email in the panel to receive an automatic notification as soon as your order is verified.
 > - **Once approved, all future binary generations and project updates are 100% automated, instantaneous, and run directly via our GitHub Actions pipeline.**
->
-> Why is an email address requested in the licensing panel?
-> 
-> Purpose: It is used solely to notify you once your Fab Order ID has been verified, or to contact you directly if there is an issue or typo with your 
-> order details.
-> 
-> Privacy Guarantee: Your email is never shared, sold, or transferred to third parties, and it is never added to marketing lists or promotional 
-> newsletters. It is strictly reserved for transactional communication between support and your studio.
 
 <img width="421" height="185" alt="request-for-approval-of-order-ID" src="https://github.com/user-attachments/assets/f100c3b7-c3ca-4edb-bc45-d16787eb6577" />
 
