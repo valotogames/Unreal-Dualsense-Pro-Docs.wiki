@@ -36,9 +36,14 @@ Get hands-on in under 60 seconds. Download our pre-configured interactive testbe
 
 🎓 **[Tutorial Quick Start Project - Follow along with the tutorial](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki/%F0%9F%8E%93-Tutorial-Quick-Start-Project)** 
 
+
+📥 **[Download the CommonUI Example Project (.zip)](https://drive.google.com/file/d/109lAUyw8JOIwYF0VNh0B7aQbg21zIhtF/view?usp=drive_link)**
+
+🎓 **[Tutorial Unreal Engine 5: Common UI & Enhanced Input Setup Guide](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki/%E2%8C%A8%EF%B8%8F%F0%9F%8E%AE-Unreal-Engine-5%3A-Common-UI-%26-Enhanced-Input-Setup-Guide)** 
+
 ---
 
-### 🎮 Example Project Download (Unreal Engine 5.8)
+### 🎮 Advanced Example Project (Unreal Engine 5.8)
 
 Get started quickly with our comprehensive example project designed specifically for Unreal Engine 5.8. This project provides fully implemented, production-ready examples for advanced PlayStation controller integration.
 
@@ -48,9 +53,9 @@ Get started quickly with our comprehensive example project designed specifically
 * 🧭 Gyroscope & Motion: Motion tracking integration for camera control, steering, or precision aiming.
 * 🔫 Adaptive Triggers: Weapon recoil for DualSense.
 
-[📥Download the UE 5.8 Example Project (.zip)](https://drive.google.com/file/d/1OUxrr16t-mME3Ag3yEj7mxB4a0Xhsi4_/view?usp=drive_link)
+📥 **[Download the UE 5.8 Example Project (.zip)](https://drive.google.com/file/d/1OUxrr16t-mME3Ag3yEj7mxB4a0Xhsi4_/view?usp=drive_link)**
 
-[📥Download the CommonUI Example Project (.zip)](https://drive.google.com/file/d/109lAUyw8JOIwYF0VNh0B7aQbg21zIhtF/view?usp=drive_link)
+🎓 **[Tutorial Dynamic Sound Submix Registration for Audio Haptics (DualSense / DualSense Edge)](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki/%F0%9F%8E%B5-Audio-%26-Audio-Haptics)** 
 
 ## 🕹️ Input Settings
 
