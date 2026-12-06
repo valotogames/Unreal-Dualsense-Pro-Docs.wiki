@@ -2,6 +2,8 @@ Learn how to configure native Unreal Engine Force Feedback curves, customize con
 
 📥 **[Download the Quick Starter Project (.zip)](https://drive.google.com/file/d/1rJAei4FxjmwSmKY2sDgh00zI42VWvw8r/view?usp=drive_link)**
 
+<a target="_blank" href="https://www.rapidtables.com/convert/number/hex-to-decimal.html?x=fb">Open this link in a new tab to convert decimals from 0 to 255 to hexadecimal.</a>
+
 ---
 
 ## 📁 1. Project Structure & Core Assets
