@@ -1,6 +1,8 @@
-<div align="center">
-<img width="900"  alt="DualSense Controller" src="https://github.com/user-attachments/assets/658838d2-b19f-477e-a57c-ce038557f449" />
-</div>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=ID_DO_SEU_VIDEO" target="_blank" rel="noopener noreferrer">
+     <img width="100%" alt="Gemini_Generated_Image_nr41wqnr41wqnr41" src="https://github.com/user-attachments/assets/5a32c630-86a0-4347-af70-b0c0c4d793a4" />
+  </a>
+</p>
 
 <h1 align="center">Middleware Unreal-Dualsense-Pro Documentation</h1>
 <p align="center">
