@@ -54,8 +54,7 @@ public:
     int SampleRate = 48000;
     bool bInitialized = false;
     bool bRingBufferInitialized = false;
-    bool bAudioStarted = false;
-
+    
     DevicePathType DevicePath;
     AudioDeviceIdType DeviceId;
     AudioRingBufferType RingBuffer;
@@ -70,17 +69,20 @@ public:
 
     // Stops the audio stream and releases all native handles/buffers. Must be safe to call multiple times.
     void Close()
-    {
-        std::lock_guard<std::mutex> Lock(WriteMutex);
-
-        // TODO: Stop the native stream, release endpoint/client handles, and reset state flags.
-        RingBuffer.clear();
-        DeviceId.clear();
-        DevicePath.clear();
-        bInitialized = false;
-        bRingBufferInitialized = false;
-        bAudioStarted = false;
-    }
+	{
+		{
+			std::lock_guard<std::mutex> Lock(WriteMutex);
+			
+			DeviceId.clear();
+			DevicePath.clear();
+			RingBuffer.clear();
+			
+			bInitialized = false;
+			bAudioStarted = false;
+			bRingBufferInitialized = false;
+			WasapiBufferFrameCount = 0;
+		}
+	}
 
     [[nodiscard]] bool IsValid() const
     {
