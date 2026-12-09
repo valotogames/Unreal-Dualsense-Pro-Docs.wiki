@@ -78,7 +78,6 @@ public:
 			RingBuffer.clear();
 			
 			bInitialized = false;
-			bAudioStarted = false;
 			bRingBufferInitialized = false;
 			WasapiBufferFrameCount = 0;
 		}
