@@ -8,7 +8,7 @@ The Middleware unreal dualsense is strictly distributed under a seat-based licen
 
 
 ### Step 1: Access the Licensing Panel
-Go to the official licensing panel: [https://license-panel.rafael-valoto.workers.dev/](https://license-panel.rafael-valoto.workers.dev/)
+Go to the official licensing panel: [panel-license-generate](https://panel-license-generate.rafael-valoto.workers.dev/)
 
 <img width="1100" height="670" alt="License-Panel" src="https://github.com/user-attachments/assets/5e5ae8de-3f5a-4a9c-b68a-3401862891c8" />
 
