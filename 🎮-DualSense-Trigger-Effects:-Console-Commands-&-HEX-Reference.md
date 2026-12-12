@@ -57,7 +57,7 @@ ds.SetTrigR 1 01 4a ff
 ds.SetTrigR 1 01 1a ff
 ```
 
-### 🟡 0x02 - GameCube Click (Simple Feedback)
+### 🟡 0x02 - Simple Feedback
 * **Description:** Simulates a digital "click" at the end of the trigger pull, similar to a GameCube controller button.
 * **Base Command (Fixed):** `[02 80 a0 ff 00 00 00 00 00 00]`
 * **Console Examples (from Log):**
