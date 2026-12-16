@@ -76,6 +76,17 @@ To enable hardware recognition for PlayStation controllers, include the followin
 +HardwareDevices=(InputClassName="GCDevice::DeviceManager",HardwareDeviceIdentifier="DualSenseEdge",PrimaryDeviceType=Gamepad,SupportedFeaturesMask=260)
 +HardwareDevices=(InputClassName="GCDevice::DeviceManager",HardwareDeviceIdentifier="DualShock4",PrimaryDeviceType=Gamepad,SupportedFeaturesMask=260)
 
+; Mac platform
+[InputPlatformSettings_Mac InputPlatformSettings]
++HardwareDevices=(InputClassName="GCDevice::DeviceManager",HardwareDeviceIdentifier="DualSense",PrimaryDeviceType=Gamepad,SupportedFeaturesMask=260)
++HardwareDevices=(InputClassName="GCDevice::DeviceManager",HardwareDeviceIdentifier="DualSenseEdge",PrimaryDeviceType=Gamepad,SupportedFeaturesMask=260)
++HardwareDevices=(InputClassName="GCDevice::DeviceManager",HardwareDeviceIdentifier="DualShock4",PrimaryDeviceType=Gamepad,SupportedFeaturesMask=260)
+
+; Web platform UE 5.9
+[InputPlatformSettings_Wasm InputPlatformSettings]
++HardwareDevices=(InputClassName="GCDevice::DeviceManager",HardwareDeviceIdentifier="DualSense",PrimaryDeviceType=Gamepad,SupportedFeaturesMask=260)
++HardwareDevices=(InputClassName="GCDevice::DeviceManager",HardwareDeviceIdentifier="DualSenseEdge",PrimaryDeviceType=Gamepad,SupportedFeaturesMask=260)
++HardwareDevices=(InputClassName="GCDevice::DeviceManager",HardwareDeviceIdentifier="DualShock4",PrimaryDeviceType=Gamepad,SupportedFeaturesMask=260)
 ```
 
 ## 🛠️ Workflow: Live Haptic Prototyping (Console to Blueprint)
