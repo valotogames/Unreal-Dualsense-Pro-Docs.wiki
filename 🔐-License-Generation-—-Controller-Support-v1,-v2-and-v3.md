@@ -1,5 +1,3 @@
-## 🔐 License Generation — Controller Support v1, v2 and v3
-
 Privacy Notice: Our DRM system is designed to protect both our intellectual property and your privacy. No personal data, hardware identifiers, or telemetry are collected or stored in your final compiled game (Shipping Build). Please read our full [Privacy Policy for DRM](https://gist.github.com/rafaelvaloto/cd037afbdcb69d179439d11d2edb4572) before generating your license.
 
 This custom DRM implementation fully complies with the [Fab EULA requirements](https://www.fab.com/eula).
