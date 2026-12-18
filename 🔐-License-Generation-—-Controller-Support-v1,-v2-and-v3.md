@@ -24,12 +24,11 @@ Enter your required project details into the panel. You will need your **Fab Ord
 > - You can provide your email in the panel to receive an automatic notification as soon as your order is verified.
 > - **Once approved, all future binary generations and project updates are 100% automated, instantaneous, and run directly via our GitHub Actions pipeline.**
 
-<img width="421" height="185" alt="request-for-approval-of-order-ID" src="https://github.com/user-attachments/assets/f100c3b7-c3ca-4edb-bc45-d16787eb6577" />
-
 ### Step 3: Download Production Binaries
 Wait a few minutes while the system compiles your exclusive `GamepadCore` libraries. Once the build finishes, download the generated `.zip` files containing the production binaries for your target platforms. 
 
-<img width="420" height="371" alt="download-production-files" src="https://github.com/user-attachments/assets/28982552-329f-4946-aca9-9462845c18f9" />
+
+<img width="591" height="596" alt="Screenshot 2026-12-17 235939" src="https://github.com/user-attachments/assets/a2b3e63d-c4de-4713-93df-3641174f7c03" />
 
 ### Step 4: Import Files into Unreal Engine
 Extract the downloaded binaries into your project's plugin directory. `Project Settings > Plugins > Gamepad Middleware`
