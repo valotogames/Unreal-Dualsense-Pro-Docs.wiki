@@ -10,7 +10,8 @@ The Middleware unreal dualsense is strictly distributed under a seat-based licen
 ### Step 1: Access the Licensing Panel
 Go to the official licensing panel: [panel-license-generate](https://panel-license-generate.rafael-valoto.workers.dev/)
 
-<img width="1100" height="670" alt="License-Panel" src="https://github.com/user-attachments/assets/5e5ae8de-3f5a-4a9c-b68a-3401862891c8" />
+<img alt="Screenshot 2026-12-17 234248" src="https://github.com/user-attachments/assets/8894fa6d-0f69-4ac3-b39f-0ae4e9e00e1c" />
+
 
 ### Step 2: Request the License & One-Time Order Verification
 
@@ -24,7 +25,6 @@ Enter your required project details into the panel. You will need your **Fab Ord
 > - **Once approved, all future binary generations and project updates are 100% automated, instantaneous, and run directly via our GitHub Actions pipeline.**
 
 <img width="421" height="185" alt="request-for-approval-of-order-ID" src="https://github.com/user-attachments/assets/f100c3b7-c3ca-4edb-bc45-d16787eb6577" />
-
 
 ### Step 3: Download Production Binaries
 Wait a few minutes while the system compiles your exclusive `GamepadCore` libraries. Once the build finishes, download the generated `.zip` files containing the production binaries for your target platforms. 
