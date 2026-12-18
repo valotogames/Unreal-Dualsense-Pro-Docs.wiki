@@ -10,7 +10,7 @@ The Middleware unreal dualsense is strictly distributed under a seat-based licen
 ### Step 1: Access the Licensing Panel
 Go to the official licensing panel: [panel-license-generate](https://panel-license-generate.rafael-valoto.workers.dev/)
 
-<img alt="Screenshot 2026-12-17 234248" src="https://github.com/user-attachments/assets/8894fa6d-0f69-4ac3-b39f-0ae4e9e00e1c" />
+<img width="421" alt="Screenshot 2026-12-17 234248" src="https://github.com/user-attachments/assets/8894fa6d-0f69-4ac3-b39f-0ae4e9e00e1c" />
 
 
 ### Step 2: Request the License & One-Time Order Verification
@@ -34,7 +34,7 @@ Wait a few minutes while the system compiles your exclusive `GamepadCore` librar
 ### Step 4: Import Files into Unreal Engine
 Extract the downloaded binaries into your project's plugin directory. `Project Settings > Plugins > Gamepad Middleware`
 
-<img width="1515" height="307" alt="Import-Download-Files" src="https://github.com/user-attachments/assets/a39bb0a1-b930-472f-95dc-0f09840d867a" />
+<img width="1143" height="499" alt="Screenshot 2026-12-17 235057" src="https://github.com/user-attachments/assets/d0dc8c87-d37b-4a92-92c7-1611f3694f4f" />
 
 After these steps, you can safely package your final game using the Unreal Build Tool (UBT). The compiled core will silently validate the project name internally, ensuring compatibility with professional CI/CD server farms while protecting the middleware's source code.
 
