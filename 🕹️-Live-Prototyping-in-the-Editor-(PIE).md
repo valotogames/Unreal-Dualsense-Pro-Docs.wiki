@@ -1,5 +1,9 @@
 Test and tune effects while holding the physical controller without stopping gameplay.
 
+📥 [Download the Quick Starter Project (.zip)](https://drive.google.com/file/d/1rJAei4FxjmwSmKY2sDgh00zI42VWvw8r/view?usp=drive_link)
+
+[Open this link in a new tab to convert decimals from 0 to 255 to hexadecimal.](https://www.rapidtables.com/convert/number/hex-to-decimal.html?x=fb)
+
 ### Step 1: Entering Play In Editor (PIE)
 1. Click **Play** (`Alt + P`) in the main Unreal Engine toolbar.
 2. Eject from the character (`F8`) or click on the **Outliner** window.
