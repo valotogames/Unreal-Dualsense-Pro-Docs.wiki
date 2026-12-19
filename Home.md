@@ -21,27 +21,45 @@ Go to the official page on the Unreal Engine Marketplace</a>
 
 ## 🚀 Getting Started
 
-> 📦 **Engine Compatibility:**  
-> Compatible with **Unreal Engine 5.2 through 5.8** (Windows, Linux, macOS).
+
+---
 
 ### ⚡ Quick Start Project: Real-Time Triggers & Force Feedback
 
 Get hands-on in under 60 seconds. Download our pre-configured interactive testbed designed to let you feel Adaptive Triggers live-tuning, native Unreal Force Feedback curves, and controller hot-swapping directly in the Editor (PIE) without writing code or restarting the engine.
 
-* 🎯 **Real-Time Trigger Prototyping:** Switch between Automatic Gun, Machine, and Resistance modes and tweak stiffness/frequencies live while holding the controller.
-* ⚙️ **Native Curve-Based Vibration:** Experience standard `UForceFeedbackEffect` curves and direct motor vibration integrated into Unreal Engine's native systems.
-* 💡 **Dynamic Lightbar Color:** Change and trigger DualSense™ and DualShock®4 RGB LEDs dynamically on game events.
-* 🔌 **Seamless Hot-Swapping:** Disconnect and reconnect DualSense or DualShock 4 controllers mid-game with zero crashes or editor freezes.
-
+- 🎯 **Real-Time Trigger Prototyping:** Switch between Automatic Gun, Machine, and Resistance modes and tweak stiffness/frequencies live while holding the controller.
+- ⚙️ **Native Curve-Based Vibration:** Experience standard `UForceFeedbackEffect` curves and direct motor vibration integrated into Unreal Engine's native systems.
+- 💡 **Dynamic Lightbar Color:** Change and trigger DualSense™ and DualShock®4 RGB LEDs dynamically on game events.
+- 🔌 **Seamless Hot-Swapping:** Disconnect and reconnect DualSense or DualShock 4 controllers mid-game with zero crashes or editor freezes.
 
 📥 **[Download the Quick Starter Project (.zip)](https://drive.google.com/file/d/1rJAei4FxjmwSmKY2sDgh00zI42VWvw8r/view?usp=drive_link)**
 
-🎓 **[Tutorial Quick Start Project - Follow along with the tutorial](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki/%F0%9F%8E%93-Tutorial-Quick-Start-Project)** 
+🎓 **[Tutorial Quick Start Project - Follow along with the tutorial](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki/%F0%9F%8E%93-Tutorial-Quick-Start-Project)**
 
+---
+
+### ⌨️🎮 CommonUI & Enhanced Input Example Project
+
+Pre-configured setup demonstrating native Unreal Engine 5 **CommonUI** navigation, focus handling, and **Enhanced Input** integration paired with PlayStation® controller recognition.
+
+- 🧭 **Native Focus & UI Navigation:** Clean menu navigation using D-Pad and face buttons with proper input mode transitions.
+- 🎛️ **Enhanced Input Ready:** Works alongside Unreal Engine's standard Input Mapping Contexts without hijacking XInput or other devices.
 
 📥 **[Download the CommonUI Example Project (.zip)](https://drive.google.com/file/d/109lAUyw8JOIwYF0VNh0B7aQbg21zIhtF/view?usp=drive_link)**
 
-🎓 **[Tutorial Unreal Engine 5: Common UI & Enhanced Input Setup Guide](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki/%E2%8C%A8%EF%B8%8F%F0%9F%8E%AE-Unreal-Engine-5%3A-Common-UI-%26-Enhanced-Input-Setup-Guide)** 
+🎓 **[Tutorial Unreal Engine 5: Common UI & Enhanced Input Setup Guide](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki/%E2%8C%A8%EF%B8%8F%F0%9F%8E%AE-Unreal-Engine-5%3A-Common-UI-%26-Enhanced-Input-Setup-Guide)**
+
+---
+
+### 🌐 HTML5 / WebAssembly (UE 5.9) — WebHID
+
+Run PlayStation® controllers natively in the browser using **Unreal Engine 5.9** (`wasm64` + `-pthread`) and the **WebHID API** (`navigator.hid`).
+
+- 🔌 **Zero-Friction Browser Bridge:** Request WebHID permissions directly from Blueprint (`Request WebHID Permission`) on `BeginPlay` or from a UI button.
+- ⚡ **Multi-Threaded `wasm64`:** Connects browser HID input/output reports directly to `GamepadCore` with low-latency shared memory.
+
+🎓 **[Tutorial: HTML5 / WebAssembly (UE 5.9) — WebHID Quick Start](https://github.com/valotogames/Unreal-Dualsense-Pro-Docs/wiki/%F0%9F%8C%90-HTML5---WebAssembly-%28UE-5.9%29-%E2%80%94-WebHID-Quick-Start)**
 
 ---
 
