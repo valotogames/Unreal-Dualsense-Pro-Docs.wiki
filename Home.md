@@ -107,11 +107,12 @@ To enable hardware recognition for PlayStation controllers, include the followin
 +HardwareDevices=(InputClassName="GCDevice::DeviceManager",HardwareDeviceIdentifier="DualShock4",PrimaryDeviceType=Gamepad,SupportedFeaturesMask=260)
 ```
 
-## 🛠️ Workflow: Live Haptic Prototyping (Console to Blueprint)
-This complete workflow is detailed in the following guides:
+## 🛠️ Live Haptic Prototyping (PIE or Console)
 
-* **[[💥 Managing Custom Triggers with Data Tables]]:** Learn to store and use your effects in Blueprints.
+Live Prototyping (PIE)
+* **[[🕹️ Live Prototyping in the Editor (PIE)]]:** As you adjust any byte value in the Details panel, feel the trigger instantly adjust its mechanical resistance under your finger in real time.
 
+Console Commands & HEX Reference
 * **[[🎮 DualSense Trigger Effects: Console Commands & HEX Reference]]:** Learn to find and test effects using the console.
 
 ## 🧩 Extending Middleware 
