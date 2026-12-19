@@ -28,7 +28,6 @@ For each row, expand the `Raw_Trigger` array and add **10 elements** (one for ea
     * `[8]` "0x0"
     * `[9]` "0x09"
 
-<img width="900" alt="S_Triggers" src="https://github.com/user-attachments/assets/4ebab078-514a-4a66-868e-c090543d0325" />
 
 ***
 <p align="center">
