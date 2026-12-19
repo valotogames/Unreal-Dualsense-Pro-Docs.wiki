@@ -40,10 +40,11 @@ Get hands-on in under 60 seconds. Download our pre-configured interactive testbe
 
 ### ⌨️🎮 CommonUI & Enhanced Input Example Project
 
-Pre-configured setup demonstrating native Unreal Engine 5 **CommonUI** navigation, focus handling, and **Enhanced Input** integration paired with PlayStation® controller recognition.
+- 🎮 Automatic Device & Icon Swapping: Dynamically updates HUD and UI action icons in real time when switching between PS5 (DualSense), PS4 (DualShock 4), Xbox, and Keyboard/Mouse.
 
-- 🧭 **Native Focus & UI Navigation:** Clean menu navigation using D-Pad and face buttons with proper input mode transitions.
-- 🎛️ **Enhanced Input Ready:** Works alongside Unreal Engine's standard Input Mapping Contexts without hijacking XInput or other devices.
+- 🧭 HUD & Menu Widget Ready: Built on a Platformer template with an interactive Player HUD, using the exact same CommonUI architecture applicable to Menu Widgets and focus navigation.
+
+- 🎛️ Enhanced Input Integration: Runs alongside Unreal Engine's standard Input Mapping Contexts without hijacking XInput or conflicting with other connected devices.
 
 📥 **[Download the CommonUI Example Project (.zip)](https://drive.google.com/file/d/109lAUyw8JOIwYF0VNh0B7aQbg21zIhtF/view?usp=drive_link)**
 
