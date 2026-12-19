@@ -8,6 +8,7 @@
 * [[Quick Start Project|🎓 Tutorial Quick Start Project]]
 * [[Common UI & Enhanced Input|⌨️🎮 Unreal Engine 5: Common UI & Enhanced Input Setup Guide]]
 * [[Audio & Audio Haptics: Best practices for implementation |🎵 Audio & Audio Haptics]]
+* [[HTML5 / WebAssembly (UE 5.9) — WebHID Quick Start | 🌐 HTML5 / WebAssembly (UE 5.9) — WebHID Quick Start]]
 
 ### 🛠️ Workflow: Haptic Prototyping
 * [[Trigger Effects: Console & HEX|🎮 DualSense Trigger Effects: Console Commands & HEX Reference]]
