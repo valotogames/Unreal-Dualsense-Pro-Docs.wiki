@@ -19,12 +19,11 @@ Your complete guide to integrating DualSense™ and DualShock®4 immersive featu
 Go to the official page on the Unreal Engine Marketplace</a>
 </p>
 
-## 🚀 Getting Started
-
+<p align="center"> 📦 Engine Compatibility: 5.2 through 5.9 </p>
 
 ---
 
-### ⚡ Quick Start Project: Real-Time Triggers & Force Feedback
+### 🚀 Quick Start Project: Real-Time Triggers & Force Feedback
 
 Get hands-on in under 60 seconds. Download our pre-configured interactive testbed designed to let you feel Adaptive Triggers live-tuning, native Unreal Force Feedback curves, and controller hot-swapping directly in the Editor (PIE) without writing code or restarting the engine.
 
