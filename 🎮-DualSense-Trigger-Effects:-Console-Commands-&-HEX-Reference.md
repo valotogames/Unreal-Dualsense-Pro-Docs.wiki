@@ -1,4 +1,5 @@
-
+>[!IMPORTANT]
+> This documentation was created based on observations and testing using the controller; the descriptions of the positions may not be accurate.
 
 This page provides the technical reference for testing adaptive trigger effects using raw console commands in the Unreal Engine console. This is primarily intended for debugging, rapid prototyping, and fine-tuning haptic sensations.
 
@@ -49,12 +50,12 @@ The DualSense controller accepts a 10-byte array to configure each trigger. The 
 (Starts resistance at ~75% with max force)
 ```cpp
 ds.SetTrigR <DeviceId> <hex bytes...>
-ds.SetTrigR 1 01 4f cf
-ds.SetTrigR 1 01 8c ff
-ds.SetTrigR 1 01 a5 ff
-ds.SetTrigR 1 01 8a ff
-ds.SetTrigR 1 01 4a ff
-ds.SetTrigR 1 01 1a ff
+ds.SetTrigR 0 01 4f cf
+ds.SetTrigR 0 01 8c ff
+ds.SetTrigR 0 01 a5 ff
+ds.SetTrigR 0 01 8a ff
+ds.SetTrigR 0 01 4a ff
+ds.SetTrigR 0 01 1a ff
 ```
 
 ### 🟡 0x02 - Simple Feedback
@@ -64,8 +65,8 @@ ds.SetTrigR 1 01 1a ff
 
 ```cpp
 ds.SetTrigR <DeviceId> <hex bytes...>
-ds.SetTrigR 1 02 80 a0 ff
-ds.SetTrigL 1 02 80 a0 ff
+ds.SetTrigR 0 02 80 a0 ff
+ds.SetTrigL 0 02 80 a0 ff
 ```
 
 ### 🔵 0x21 - Inclination Feedback
@@ -74,21 +75,21 @@ ds.SetTrigL 1 02 80 a0 ff
 
 ```cpp
 ds.SetTrigR <DeviceId> <hex bytes...>
-ds.SetTrigR 1 21 fe 03 f8 ff ff 3f
-ds.SetTrigL 1 21 c0 03 00 00 fc 3f
-ds.SetTrigR 1 21 c7 00 ff 01 fc 00
-ds.SetTrigR 1 21 f8 03 00 48 92 24
-ds.SetTrigR 1 21 0e 03 00 00 92 24
-ds.SetTrigR 1 21 c0 03 00 00 00 3f
-ds.SetTrigR 1 21 fe 03 f8 6f bb 2d
-ds.SetTrigR 1 21 fe 03 f8 ed b6 24
-ds.SetTrigR 1 21 fe 03 b8 dd 72 13
-ds.SetTrigR 1 21 fe 03 b8 cb 4d 01
-ds.SetTrigR 1 21 e0 03 00 80 77 02
-ds.SetTrigR 1 21 fe 03 b0 ed ff 3f
-ds.SetTrigR 1 21 fe 03 d0 c6 d6 3e
-ds.SetTrigR 1 21 f0 03 00 f0 4e
-ds.SetTrigR 1 21 fe 03 b8 b9
+ds.SetTrigR 0 21 fe 03 f8 ff ff 3f
+ds.SetTrigL 0 21 c0 03 00 00 fc 3f
+ds.SetTrigR 0 21 c7 00 ff 01 fc 00
+ds.SetTrigR 0 21 f8 03 00 48 92 24
+ds.SetTrigR 0 21 0e 03 00 00 92 24
+ds.SetTrigR 0 21 c0 03 00 00 00 3f
+ds.SetTrigR 0 21 fe 03 f8 6f bb 2d
+ds.SetTrigR 0 21 fe 03 f8 ed b6 24
+ds.SetTrigR 0 21 fe 03 b8 dd 72 13
+ds.SetTrigR 0 21 fe 03 b8 cb 4d 01
+ds.SetTrigR 0 21 e0 03 00 80 77 02
+ds.SetTrigR 0 21 fe 03 b0 ed ff 3f
+ds.SetTrigR 0 21 fe 03 d0 c6 d6 3e
+ds.SetTrigR 0 21 f0 03 00 f0 4e
+ds.SetTrigR 0 21 fe 03 b8 b9
 
 ```
 
@@ -110,14 +111,14 @@ Result: Strong, clickless bow from position 2 to 8.
 
 ```cpp
 ds.SetTrigR <DeviceId> <hex bytes...>
-ds.SetTrigR 1 22 02 01 0f
-ds.SetTrigR 1 22 82 02 3f
-ds.SetTrigR 1 22 02 01 3b
-ds.SetTrigR 1 22 02 01 3f
-ds.SetTrigR 1 22 82 00 3f
-ds.SetTrigR 1 22 04 01 24
-ds.SetTrigR 1 22 02 02 1e
-ds.SetTrigR 1 22 02 01 3f
+ds.SetTrigR 0 22 02 01 0f
+ds.SetTrigR 0 22 82 02 3f
+ds.SetTrigR 0 22 02 01 3b
+ds.SetTrigR 0 22 02 01 3f
+ds.SetTrigR 0 22 82 00 3f
+ds.SetTrigR 0 22 04 01 24
+ds.SetTrigR 0 22 02 02 1e
+ds.SetTrigR 0 22 02 01 3f
 ```
 
 ### 🟣 0x23 - Galloping
@@ -128,11 +129,11 @@ ds.SetTrigR 1 22 02 01 3f
 
 ```cpp
 ds.SetTrigR <DeviceId> <hex bytes...>
-ds.SetTrigR 1 23 02 02 1e 04
-ds.SetTrigR 1 23 04 01 0f 04
-ds.SetTrigR 1 23 20 02 0f 02
-ds.SetTrigR 1 23 04 01 0f 04
-ds.SetTrigR 1 23 20 02 0f 02
+ds.SetTrigR 0 23 02 02 1e 04
+ds.SetTrigR 0 23 04 01 0f 04
+ds.SetTrigR 0 23 20 02 0f 02
+ds.SetTrigR 0 23 04 01 0f 04
+ds.SetTrigR 0 23 20 02 0f 02
 ```
 
 
@@ -142,13 +143,13 @@ ds.SetTrigR 1 23 20 02 0f 02
 * **Console Examples (from Log):**
 ```cpp
 ds.SetTrigR <DeviceId> <hex bytes...>
-ds.SetTrigR 1 25 20 01 07
-ds.SetTrigR 1 25 c0 00 02
-ds.SetTrigR 1 25 40 01 07
-ds.SetTrigR 1 25 10 01 07
-ds.SetTrigR 1 25 80 01 07
-ds.SetTrigR 1 25 08 01 07
-ds.SetTrigR 1 25 20 01 00
+ds.SetTrigR 0 25 20 01 07
+ds.SetTrigR 0 25 c0 00 02
+ds.SetTrigR 0 25 40 01 07
+ds.SetTrigR 0 25 10 01 07
+ds.SetTrigR 0 25 80 01 07
+ds.SetTrigR 0 25 08 01 07
+ds.SetTrigR 0 25 20 01 00
 ```
 
 ### 🟤 0x26 - Automatic Gun (Vibration)
@@ -159,15 +160,15 @@ ds.SetTrigR 1 25 20 01 00
 
 ```cpp
 ds.SetTrigR <DeviceId> <hex bytes...>
-ds.SetTrigR 1 26 f8 3 00 00 8f 3f 0 0 9
-ds.SetTrigR 1 26 fc 3 80 24 49 12 0 0 9
-ds.SetTrigR 1 26 f0 3 00 40 92 24 0 0 9
-ds.SetTrigR 1 26 fc 3 80 24 49 12 0 0 9
-ds.SetTrigR 1 26 f0 3 00 40 92 24 0 0 9
-ds.SetTrigR 1 26 80 3 00 00 e0 3f 0 0 4
-ds.SetTrigR 1 26 00 2 00 00 00 38 0 0 0c
-ds.SetTrigR 1 26 00 2 00 00 00 38 0 0 04
-ds.SetTrigR 1 26 00 3 00 00 00 1b 0 0 0c
+ds.SetTrigR 0 26 f8 3 00 00 8f 3f 0 0 9
+ds.SetTrigR 0 26 fc 3 80 24 49 12 0 0 9
+ds.SetTrigR 0 26 f0 3 00 40 92 24 0 0 9
+ds.SetTrigR 0 26 fc 3 80 24 49 12 0 0 9
+ds.SetTrigR 0 26 f0 3 00 40 92 24 0 0 9
+ds.SetTrigR 0 26 80 3 00 00 e0 3f 0 0 4
+ds.SetTrigR 0 26 00 2 00 00 00 38 0 0 0c
+ds.SetTrigR 0 26 00 2 00 00 00 38 0 0 04
+ds.SetTrigR 0 26 00 3 00 00 00 1b 0 0 0c
 ```
 
 ### ⚫ 0x27 - Machine
@@ -187,12 +188,12 @@ ds.SetTrigR 1 26 00 3 00 00 00 1b 0 0 0c
 **Console Examples (from Log):**
 ```cpp
 ds.SetTrigR <DeviceId> <hex bytes...>
-ds.SetTrigR 1 27 02 02 3a 0a 05
-ds.SetTrigR 1 27 02 02 3a 0a 05
-ds.SetTrigR 1 27 40 01 3a 0a 05
-ds.SetTrigR 1 27 10 01 28 0f 06
-ds.SetTrigR 1 27 80 02 32 19 02
-ds.SetTrigR 1 27 10 01 28 0f 0d
+ds.SetTrigR 0 27 02 02 3a 0a 05
+ds.SetTrigR 0 27 02 02 3a 0a 05
+ds.SetTrigR 0 27 40 01 3a 0a 05
+ds.SetTrigR 0 27 10 01 28 0f 06
+ds.SetTrigR 0 27 80 02 32 19 02
+ds.SetTrigR 0 27 10 01 28 0f 0d
 ```
 
 * **[[💥 Managing Custom Triggers with Data Tables]]** Learn to store and use your effects in Blueprints.
