@@ -1,23 +1,16 @@
+You can extend `GCDevice::DeviceManager` directly in your game module to customize input handling, touch gestures, motion filtering, haptics, or device property events without modifying the middleware source. Because `DeviceManager` already implements Unreal Engine's `IInputDevice` and `IHapticDevice` interfaces, your subclass inherits native integration with Force Feedback, Haptic Feedback Effects, Enhanced Input, and device properties out of the box—you only override the virtual methods you need to change.
 
-You can also inject a custom implementation of the `DeviceManager`. This is useful if you want to implement your own input buffering, custom button mapping, or specialized haptic logic without modifying the middleware source.
+> [!IMPORTANT]
+> **Critical Hooks When Overriding `Tick` or `SetDeviceProperty`**
+> - **`Tick(float DeltaTime)`:** If you override `Tick`, keep calling `Registry->PushQueueUpdateInput(PluginSettings::PollInterval)` on your poll interval (and `DiscoverDevices` where platform-specific polling is required, such as `PLATFORM_WASM`). Skipping `PushQueueUpdateInput` stalls queued input updates.
+> - **`SetDeviceProperty(int32 ControllerId, const FInputDeviceProperty* Property)`:** Handle `Request_Device_Update` (triggered by engine/OS device-change notifications such as `WM_DEVICECHANGE`) and call `FDeviceRegistry::Get()->DiscoverDevices(2.f)` so newly connected or swapped controllers are detected promptly.
 
-> [!TIP]
-> To ensure that your custom implementation works with native Unreal Engine assets (like **Haptic Feedback Effects**, **Force Feedback Assets**, and **Device Properties**), your class must correctly implement or override the methods from `IInputDevice` and `IHapticDevice`.
+## Overridable `DeviceManager` Surface
 
-### Required Interfaces for Native Assets
-
-If you want your custom manager to support native Unreal features, ensure it implements/overrides:
-
-*   **`IHapticDevice`**: haptic assets.
-    *   `SetHapticFeedbackValues`: Processes frequency and amplitude values from assets.
-    *   `GetHapticFrequencyRange`: Determines the valid frequency range supported by the device.
-    *   `GetHapticAmplitudeScale`: Returns the scaling factor for amplitude mapping.
-*   **`IInputDevice`**: Required for standard vibration, light color, and properties.
-    *   `SetChannelValues` / `SetChannelValue`: Essential for `UForceFeedbackEffect` assets.
-    *   `SetLightColor` / `ResetLightColor`: Controls the controller's LED.
-    *   `SetDeviceProperty`: Handles `UInputDeviceProperty` (e.g., Adaptive Triggers via Unreal 5.1+ system).
-    *   `GetHapticDevice`: Returns the `IHapticDevice*` interface (usually `return this;`).
-    *   `IsGamepadAttached`: Returns whether the device is currently connected.
+- **Lifecycle & Frame Loop:** `Tick`, `SendControllerEvents`, `SetMessageHandler`, `Exec`
+- **Native Feedback & Capabilities (`IInputDevice` / `IHapticDevice`):** `SupportsForceFeedback`, `SetChannelValues`, `SetChannelValue`, `SetDeviceProperty`, `SetLightColor`, `ResetLightColor`, `SetHapticFeedbackValues`, `GetHapticFrequencyRange`, `GetHapticAmplitudeScale`, `GetHapticDevice`, `IsGamepadAttached`
+- **Device Mapping & Events:** `OnUserLoginChangedEvent`, `OnBeforeMapInputDeviceToUser`, `OnBeforeDisconnectDevice`, `CheckEvents`, `CheckButtonInput`
+- **Sensors & Touch:** `SensorsImpl`, `TouchpadImpl` (plus `mutable` per-device state maps such as `DeviceTouchStates`, `DeviceButtons`, `FilterSensors`, `PSButtonHoldTimes`, `VibrationChanges`)
 
 ### Custom implementation example:
 
@@ -53,6 +46,41 @@ public:
      */
     mutable TMap<int32, bool> DeviceTouchStates;
 
+    virtual void Tick(float DeltaTime) override
+	{
+		const FDeviceRegistry* Registry = FDeviceRegistry::Get();
+		if (!Registry)
+		{
+			return;
+		}
+
+		PollAccumulator += DeltaTime;
+		if (PollAccumulator >= PluginSettings::PollInterval)
+		{
+			PollAccumulator = 0.f;
+			// Required to flush queued input updates into the manager pipeline.
+			Registry->PushQueueUpdateInput(PluginSettings::PollInterval);
+		}
+	}
+
+	virtual void SetDeviceProperty(int32 ControllerId, const FInputDeviceProperty* Property) override
+	{
+		if (!Property)
+		{
+			return;
+		}
+
+		static const FName RequestDeviceUpdateName(TEXT("Request_Device_Update"));
+		if (Property->Name == RequestDeviceUpdateName)
+		{
+			if (FDeviceRegistry* Registry = FDeviceRegistry::Get())
+			{
+				Registry->DiscoverDevices(2.f);
+			}
+			return;
+		}
+	}
+
     // --- Touchpad implementation ---
     virtual void TouchpadImpl(FInputContext& FrameInput, const FPlatformUserId UserId,
                               const FInputDeviceId InputDeviceId, float DeltaTime) const override
@@ -86,15 +114,6 @@ public:
         if (TouchLibraryInstance->IsEnabledGesture() && PluginSettings::GestureEvent == EGamepadGestureEvent::Zoom)
         {
             // Handle Zoom gesture logic
-        }
-    }
-
-    // --- Device Property Events ---
-    virtual void SetDeviceProperty(int32 ControllerId, const FInputDeviceProperty* Property) override
-    {
-        if (!Property)
-        {
-            return;
         }
     }
 
