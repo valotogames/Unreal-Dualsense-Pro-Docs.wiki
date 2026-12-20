@@ -1,10 +1,14 @@
 <p align="center">
   <a href="https://www.youtube.com/@rafaelvaloto26" target="_blank" rel="noopener noreferrer">
      <img width="100%" alt="Gemini_Generated_Image_nr41wqnr41wqnr41" src="https://github.com/user-attachments/assets/5a32c630-86a0-4347-af70-b0c0c4d793a4" />
+
+
+<img width="10%" alt="2x1_As_CopyGemini_Generated_Image_c71b4ecdb7d1c64e" src="https://github.com/user-attachments/assets/e21c9f00-8870-489d-90a8-a6b52a687cee" />
+
   </a>
 </p>
 
-<h1 align="center">Middleware Unreal-Dualsense-Pro Documentation</h1>
+<h1 align="center">Documentation</h1>
 <p align="center">
 Your complete guide to integrating DualSense™ and DualShock®4 immersive features into your Unreal Engine projects.</p>
 <p align="center">
@@ -144,5 +148,6 @@ To learn how to generate your production license and safely import the binaries 
 <p align="center">
   <a href="https://github.com/valotogames/Unreal-Dualsense-Pro-Docs">Back to the Main Repository</a>
 </p>
+
 
 
