@@ -15,7 +15,6 @@ In the **Details** panel on the right, locate the **`Dual Sense`** section:
    * `Continuous`: Constant baseline resistance.
    * `Automatic Gun`: Simulates automatic weapon recoil, cycle frequency, and kickback.
    * `Machine`: Simulates mechanical or vehicle vibration.
-   * `Custom`: Allows granular, 11-byte low-level control.
 2. **Byte Fine-Tuning:**
    * **Byte 1 & Byte 2 (`Value: 255.0`):** Define the starting position and primary resistance threshold.
    * **Byte 6 (`Value: 255.0`):** Sets the peak recoil force when the trigger breaks past the threshold.
