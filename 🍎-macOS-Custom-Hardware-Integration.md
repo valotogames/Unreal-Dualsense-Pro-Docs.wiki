@@ -23,133 +23,273 @@ Below is an example policy structure based on a macOS implementation:
 
 ```cpp
 #pragma once
+
 #include "CoreMinimal.h"
+#include "GCore/Types/Structs/Config/GamepadCalibration.h"
+#include "GImplementations/Utils/GamepadSensors.h"
+#include "Helpers/DualSenseLog.h"
+#include <cstddef>
+#include <cstdint>
+#include <cstdio>
+#include <cstring>
 #include <vector>
-// Include your middleware types (FDeviceContext, etc.)
+
+// Include hidapi header (e.g., <hidapi/hidapi.h>) and ensure FDeviceContext / INVALID_PLATFORM_HANDLE are declared.
 
 namespace MacPlatformPolicy
 {
-    struct FMacHardware
-    {
-        FMacHardware() = default;
-        
-        void Detect(std::vector<FDeviceContext>& Devices) { /* macOS hid_enumerate implementation */ }
-        void InvalidateHandle(FDeviceContext* Context) { /* hid_close cleanup */ }
+	struct FMacHardware
+	{
+		FMacHardware() = default;
 
-        // Implementation of the required Hardware Policy methods for macOS
-        void Read(FDeviceContext* Context) { /* macOS hid_read implementation */
-            hid_device* DeviceHandle = static_cast<hid_device*>(Context->Handle);
+		void Detect(std::vector<FDeviceContext>& Devices)
+		{
+			Devices.clear();
 
-            // Check if the DeviceType and ConnectionType are correct before attempting to read
-            // only read the full report length for DS4 over Bluetooth, because it has a larger input report size
-            if (Context->ConnectionType == EDSDeviceConnection::Bluetooth && Context->DeviceType == EDSDeviceType::DualShock4)
-            {
-                constexpr size_t InputReportLength = 547;
-                int BytesRead = hid_read(Context->Handle, Context->BufferDS4, InputReportLength);
-                if (BytesRead < 0)
-                {
-                    Context->IsConnected = false;
-                }
-            }
-            else
-            {
-                const size_t InputBufferSize = Context->ConnectionType == EDSDeviceConnection::Bluetooth ? 78 : 64;
-                int BytesRead = hid_read(Context->Handle, Context->Buffer, InputBufferSize);
-                if (BytesRead < 0)
-                {
-                    Context->IsConnected = false;
-                }
-            }
-        }
-        
-        void Write(FDeviceContext* Context) { /* macOS hid_write implementation */
-            size_t InReportLength = Context->DeviceType == EDSDeviceType::DualShock4 ? 32 : 74;
-	        size_t OutputReportLength = Context->ConnectionType == EDSDeviceConnection::Bluetooth ? 78 : InReportLength;
-        }
-        
-        bool CreateHandle(FDeviceContext* Context) {
-            // e.g., hid_open_path(Context->Path.c_str());
-            
-            ConfigureFeatures(Context); // Call to configure features after handle creation
-            return true;
-        }
-        
-        /* macOS audio haptics Bluetooth */
-        void ProcessAudioHaptic(FDeviceContext* Context) {
-            hid_device* DeviceHandle = static_cast<hid_device*>(Context->Handle);
-            if (!Context || !DeviceHandle)
-            {
-                return;
-            }
-        
-            if (Context->ConnectionType != EDSDeviceConnection::Bluetooth)
-            {
-                return;
-            }
-        
-            constexpr size_t BufferSize = sizeof(Context->BufferHapitcs);
-            int BytesWritten = hid_write(DeviceHandle, Context->BufferHapitcs, BufferSize);
-            if (BytesWritten < 0)
-            {
-                // Log error handling
-            }
-        }
-        
-        // Additional Mac-specific configuration steps
-        void ConfigureFeatures(FDeviceContext* Context) {
-            hid_device* DeviceHandle = static_cast<hid_device*>(Context->Handle);
+			// Enumerate all Sony HID devices; product_id == 0 matches all PIDs for VID 0x054C.
+			hid_device_info* EnumHead = hid_enumerate(0x054C, 0x0);
+			for (hid_device_info* Cur = EnumHead; Cur != nullptr; Cur = Cur->next)
+			{
+				EDSDeviceType Type = EDSDeviceType::NotFound;
+				switch (Cur->product_id)
+				{
+					case 0x05C4:
+					case 0x09CC:
+						Type = EDSDeviceType::DualShock4;
+						break;
+					case 0x0CE6:
+						Type = EDSDeviceType::DualSense;
+						break;
+					case 0x0DF2:
+						Type = EDSDeviceType::DualSenseEdge;
+						break;
+					default:
+						Type = EDSDeviceType::NotFound;
+						break;
+				}
 
-            using namespace FGamepadSensors;
-            FGamepadCalibration Calibration;
-        
-            if (Context->DeviceType == EDSDeviceType::DualShock4)
-            {
-                if (Context->ConnectionType == EDSDeviceConnection::Usb)
-                {
-                    unsigned char FeatureBuffer[37] = {0};
-                    std::memset(FeatureBuffer, 0, sizeof(FeatureBuffer));
-        
-                    FeatureBuffer[0] = 0x02;
-                    if (!hid_get_feature_report(DeviceHandle, FeatureBuffer, 37))
-                    {
-                        return;
-                    }
-        
-                    DualShockCalibrationSensors(FeatureBuffer, Calibration, Context);
-                }
-                else
-                {
-        
-                    unsigned char FeatureBuffer[41] = {0};
-                    std::memset(FeatureBuffer, 0, sizeof(FeatureBuffer));
-        
-                    FeatureBuffer[0] = 0x05;
-                    if (!hid_get_feature_report(DeviceHandle, FeatureBuffer, 41))
-                    {
-                        return;
-                    }
-        
-                    DualShockCalibrationSensors(FeatureBuffer, Calibration, Context);
-                }
-        
-                Context->Calibration = Calibration;
-            }
-            else
-            {
-                unsigned char FeatureBuffer[41] = {0};
-                std::memset(FeatureBuffer, 0, sizeof(FeatureBuffer));
-        
-                FeatureBuffer[0] = 0x05;
-                if (!hid_get_feature_report(DeviceHandle, FeatureBuffer, 41))
-                {
-                    return;
-                }
-        
-                DualSenseCalibrationSensors(FeatureBuffer, Calibration, Context);
-                Context->Calibration = Calibration;
-            }
-        }
-    };
+				if (Type == EDSDeviceType::NotFound || !Cur->path)
+				{
+					continue;
+				}
+
+				FDeviceContext Context = {};
+				Context.Handle = INVALID_PLATFORM_HANDLE;
+				Context.DeviceType = Type;
+				Context.IsConnected = true;
+
+				std::snprintf(Context.Path, sizeof(Context.Path), "%s", Cur->path);
+
+				// Detect Bluetooth transport from path heuristics when bus metadata is unavailable.
+				if (std::strstr(Context.Path, "Bluetooth") != nullptr ||
+				    std::strstr(Context.Path, "BT_") != nullptr)
+				{
+					Context.ConnectionType = EDSDeviceConnection::Bluetooth;
+				}
+				else
+				{
+					Context.ConnectionType = EDSDeviceConnection::Usb;
+				}
+
+				Devices.push_back(Context);
+			}
+
+			if (EnumHead)
+			{
+				hid_free_enumeration(EnumHead);
+			}
+		}
+
+		void Read(FDeviceContext* Context)
+		{
+			if (!Context)
+			{
+				return;
+			}
+
+			if (Context->Handle == INVALID_PLATFORM_HANDLE || !Context->Handle)
+			{
+				Context->IsConnected = false;
+				return;
+			}
+
+			if (!Context->IsConnected)
+			{
+				return;
+			}
+
+			hid_device* DeviceHandle = static_cast<hid_device*>(Context->Handle);
+			int BytesRead = 0;
+
+			if (Context->ConnectionType == EDSDeviceConnection::Bluetooth &&
+			    Context->DeviceType == EDSDeviceType::DualShock4)
+			{
+				// DS4 over Bluetooth uses a larger extended input report buffer.
+				constexpr size_t InputReportLength = 547;
+				BytesRead = hid_read(DeviceHandle, Context->BufferDS4, InputReportLength);
+			}
+			else
+			{
+				const size_t InputBufferSize =
+					(Context->ConnectionType == EDSDeviceConnection::Bluetooth) ? 78 : 64;
+				BytesRead = hid_read(DeviceHandle, Context->Buffer, InputBufferSize);
+			}
+
+			if (BytesRead < 0)
+			{
+				Context->IsConnected = false;
+			}
+		}
+
+		void Write(FDeviceContext* Context)
+		{
+			if (!Context)
+			{
+				return;
+			}
+
+			if (Context->Handle == INVALID_PLATFORM_HANDLE || !Context->Handle)
+			{
+				Context->IsConnected = false;
+				return;
+			}
+
+			hid_device* DeviceHandle = static_cast<hid_device*>(Context->Handle);
+			const size_t InReportLength =
+				(Context->DeviceType == EDSDeviceType::DualShock4) ? 32 : 74;
+			const size_t OutputReportLength =
+				(Context->ConnectionType == EDSDeviceConnection::Bluetooth) ? 78 : InReportLength;
+
+			const int BytesWritten = hid_write(
+				DeviceHandle,
+				Context->GetRawOutputBuffer(),
+				OutputReportLength);
+
+			if (BytesWritten < 0)
+			{
+				Context->IsConnected = false;
+			}
+		}
+
+		bool CreateHandle(FDeviceContext* DeviceContext)
+		{
+			if (!DeviceContext || DeviceContext->Path[0] == '\0')
+			{
+				return false;
+			}
+
+			hid_device* DeviceHandle = hid_open_path(DeviceContext->Path);
+			if (!DeviceHandle)
+			{
+				return false;
+			}
+
+			// Keep reads non-blocking so the engine tick loop does not stall.
+			hid_set_nonblocking(DeviceHandle, 1);
+
+			DeviceContext->Handle = DeviceHandle;
+			DeviceContext->IsConnected = true;
+			ConfigureFeatures(DeviceContext);
+			return true;
+		}
+
+		void InvalidateHandle(FDeviceContext* Context)
+		{
+			if (!Context)
+			{
+				return;
+			}
+
+			if (Context->Handle != INVALID_PLATFORM_HANDLE && Context->Handle != nullptr)
+			{
+				hid_device* DeviceHandle = static_cast<hid_device*>(Context->Handle);
+				hid_close(DeviceHandle);
+				Context->Handle = INVALID_PLATFORM_HANDLE;
+				Context->IsConnected = false;
+
+				unsigned char* RawOutput = Context->GetRawOutputBuffer();
+				std::memset(RawOutput, 0, 78);
+				std::memset(Context->Buffer, 0, 78);
+				std::memset(Context->BufferDS4, 0, 547);
+				std::memset(Context->BufferHapitcs, 0, 398);
+				std::memset(Context->Path, 0, 260);
+			}
+		}
+
+		void ProcessAudioHaptic(FDeviceContext* Context)
+		{
+			if (!Context || Context->Handle == INVALID_PLATFORM_HANDLE || !Context->Handle)
+			{
+				return;
+			}
+
+			if (Context->ConnectionType != EDSDeviceConnection::Bluetooth)
+			{
+				return;
+			}
+
+			hid_device* DeviceHandle = static_cast<hid_device*>(Context->Handle);
+			constexpr size_t BufferSize = sizeof(Context->BufferHapitcs);
+			const int BytesWritten = hid_write(DeviceHandle, Context->BufferHapitcs, BufferSize);
+			if (BytesWritten < 0)
+			{
+				UE_LOG(LogDualSense, Warning, TEXT("Failed to write macOS Bluetooth audio haptic report."));
+			}
+		}
+
+		void ConfigureFeatures(FDeviceContext* Context)
+		{
+			if (!Context || Context->Handle == INVALID_PLATFORM_HANDLE || !Context->Handle)
+			{
+				return;
+			}
+
+			hid_device* DeviceHandle = static_cast<hid_device*>(Context->Handle);
+
+			using namespace FGamepadSensors;
+			FGamepadCalibration Calibration;
+
+			if (Context->DeviceType == EDSDeviceType::DualShock4)
+			{
+				if (Context->ConnectionType == EDSDeviceConnection::Usb)
+				{
+					unsigned char FeatureBuffer[37] = {0};
+					FeatureBuffer[0] = 0x02;
+					if (hid_get_feature_report(DeviceHandle, FeatureBuffer, sizeof(FeatureBuffer)) < 0)
+					{
+						return;
+					}
+
+					DualShockCalibrationSensors(FeatureBuffer, Calibration);
+				}
+				else
+				{
+					unsigned char FeatureBuffer[41] = {0};
+					FeatureBuffer[0] = 0x05;
+					if (hid_get_feature_report(DeviceHandle, FeatureBuffer, sizeof(FeatureBuffer)) < 0)
+					{
+						return;
+					}
+
+					DualShockCalibrationSensors(FeatureBuffer, Calibration);
+				}
+
+				Context->Calibration = Calibration;
+			}
+			else
+			{
+				unsigned char FeatureBuffer[41] = {0};
+				FeatureBuffer[0] = 0x05;
+				if (hid_get_feature_report(DeviceHandle, FeatureBuffer, sizeof(FeatureBuffer)) < 0)
+				{
+					return;
+				}
+
+				DualSenseCalibrationSensors(FeatureBuffer, Calibration);
+				Context->Calibration = Calibration;
+			}
+		}
+	};
 }
 ```
 
