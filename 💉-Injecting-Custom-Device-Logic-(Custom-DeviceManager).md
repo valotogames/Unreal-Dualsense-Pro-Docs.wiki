@@ -2,7 +2,7 @@ You can extend `GCDevice::DeviceManager` directly in your game module to customi
 
 > [!IMPORTANT]
 > **Critical Hooks When Overriding `Tick` or `SetDeviceProperty`**
-> - **`Tick(float DeltaTime)`:** If you override `Tick`, keep calling `Registry->PushQueueUpdateInput(PluginSettings::PollInterval)` on your poll interval (and `DiscoverDevices` where platform-specific polling is required, such as `PLATFORM_WASM`). Skipping `PushQueueUpdateInput` stalls queued input updates.
+> - **`Tick(float DeltaTime)`:** If you override `Tick`, keep calling `Registry->PushQueueUpdateInput(PluginSettings::PollInterval)`. Skipping `PushQueueUpdateInput` stalls queued input updates.
 > - **`SetDeviceProperty(int32 ControllerId, const FInputDeviceProperty* Property)`:** Handle `Request_Device_Update` (triggered by engine/OS device-change notifications such as `WM_DEVICECHANGE`) and call `FDeviceRegistry::Get()->DiscoverDevices(2.f)` so newly connected or swapped controllers are detected promptly.
 
 ## Overridable `DeviceManager` Surface
