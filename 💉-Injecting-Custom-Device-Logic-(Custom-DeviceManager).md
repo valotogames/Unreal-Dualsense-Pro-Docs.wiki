@@ -64,6 +64,7 @@ public:
 			return;
 		}
 
+        // Handle Request_Device_Update from WM_DEVICECHANGE to trigger immediate device scan.
 		static const FName RequestDeviceUpdateName(TEXT("Request_Device_Update"));
 		if (Property->Name == RequestDeviceUpdateName)
 		{
