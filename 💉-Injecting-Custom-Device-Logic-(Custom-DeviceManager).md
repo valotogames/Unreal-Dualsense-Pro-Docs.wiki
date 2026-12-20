@@ -39,13 +39,7 @@ class FMyCustomDeviceManager : public DeviceManager
 {
 public:
     using DeviceManager::DeviceManager;
-
-    /** 
-     * Map to track the previous frame's touch state per DeviceID.
-     * Marked as 'mutable' so it can be updated within const methods.
-     */
-    mutable TMap<int32, bool> DeviceTouchStates;
-
+    
     virtual void Tick(float DeltaTime) override
 	{
 		const FDeviceRegistry* Registry = FDeviceRegistry::Get();
