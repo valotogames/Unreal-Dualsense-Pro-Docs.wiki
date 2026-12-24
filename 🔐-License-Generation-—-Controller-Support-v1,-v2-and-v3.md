@@ -1,6 +1,5 @@
-Privacy Notice: Our DRM system is designed to protect both our intellectual property and your privacy. No personal data, hardware identifiers, or telemetry are collected or stored in your final compiled game (Shipping Build). Please read our full [Privacy Policy for DRM](https://gist.github.com/rafaelvaloto/cd037afbdcb69d179439d11d2edb4572) before generating your license.
+Privacy Notice: Our DRM system is designed to protect both our intellectual property and your privacy. No personal data, hardware identifiers, or telemetry are collected or stored in your final compiled game (Shipping Build). Please read our full [Privacy Policy](https://gamepad-middleware.valoto.games/terms) before generating your license.
 
-This custom DRM implementation fully complies with the [Fab EULA requirements](https://www.fab.com/eula).
 
 The Middleware unreal dualsense is strictly distributed under a seat-based licensing model to protect the intellectual property of the architecture. To package your final game (Production Build), you must generate a specific license through our dedicated panel.
 
@@ -8,7 +7,8 @@ The Middleware unreal dualsense is strictly distributed under a seat-based licen
 ### Step 1: Access the Licensing Panel
 Go to the official licensing panel: [panel-license-generate](https://panel-license-generate.rafael-valoto.workers.dev/)
 
-<img width="421" alt="Screenshot 2026-12-17 234248" src="https://github.com/user-attachments/assets/8894fa6d-0f69-4ac3-b39f-0ae4e9e00e1c" />
+
+<img width="958" height="846" alt="Panel_License" src="https://github.com/user-attachments/assets/5466edcf-72c1-48b8-89f7-c2badad44fb5" />
 
 
 ### Step 2: Request the License & One-Time Order Verification
@@ -24,9 +24,6 @@ Enter your required project details into the panel. You will need your **Fab Ord
 
 ### Step 3: Download Production Binaries
 Wait a few minutes while the system compiles your exclusive `GamepadCore` libraries. Once the build finishes, download the generated `.zip` files containing the production binaries for your target platforms. 
-
-
-<img width="591" height="596" alt="Screenshot 2026-12-17 235939" src="https://github.com/user-attachments/assets/a2b3e63d-c4de-4713-93df-3641174f7c03" />
 
 ### Step 4: Import Files into Unreal Engine
 Extract the downloaded binaries into your project's plugin directory. `Project Settings > Plugins > Gamepad Middleware`
